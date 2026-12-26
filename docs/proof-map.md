@@ -8,7 +8,7 @@ An open section may contain checked intermediate results. Its full statement is 
 | 1 | Two divisors beyond the length of the interval | `th:large`, `th:count`, `th:exp` | Open |
 | 2 | The mass supplied by two and three primes | `lem:lists` | Open |
 | 3 | Two reciprocals on a progression | `lem:energy`, `cor:bil` | Both proved |
-| 4 | Replacing a modulus by a difference | `lem:exchange` | Open |
+| 4 | Replacing a modulus by a difference | `lem:exchange` | Proved |
 | 5 | A short representative of each cubic root | Supporting argument | Open |
 | 6 | Separating the parts of the phase | `lem:real` | Open |
 | 7 | Summing over the cubic representatives | Supporting argument | Open |
@@ -28,8 +28,10 @@ An open section may contain checked intermediate results. Its full statement is 
 
 [ReciprocalBilinear.lean](../CubicDivisors/ReciprocalBilinear.lean) · `corollary_3_2` recovers the published bound and `bilinear_strong` gives the stronger version. `reciprocal_eq` identifies the actual reciprocal phase, `fourth_moment` uses exact orthogonality and `bilinear_eighth` handles arbitrary finite index sets.
 
-## Section 4 · intermediate results
+## Full proof in Section 4
 
-[ExchangeKernel.lean](../CubicDivisors/ExchangeKernel.lean) · `exchange_kernel` bounds the separated reciprocal kernel for a nonunit frequency. [OrderMask.lean](../CubicDivisors/OrderMask.lean) · `Rect.band_bound` imposes a dyadic window on the difference and a congruence class. The full estimate involving the periodic weight is pending.
+[ExchangeKernel.lean](../CubicDivisors/ExchangeKernel.lean) · `exchange_kernel` bounds the separated reciprocal kernel for a nonunit frequency. [OrderMask.lean](../CubicDivisors/OrderMask.lean) · `Rect.band_bound` imposes a dyadic window on the difference and a congruence class.
 
-Both numbered results in Section 3 are proved, with stronger bounds. Six of the eight numbered statements remain open, including the large-prime-factor theorem.
+[ExchangeBound.lean](../CubicDivisors/ExchangeBound.lean) · `Exchange.lemma_4_1` is the full statement and `Exchange.exchange_strong` extends the range. `Exchange.translation` converts the sum over all integers on a common real interval. `Exchange.twisted_cs` keeps all labels together for the diagonal, using `Exchange.potential_sub` even on the added rows. `Exchange.positive_eq` and `Exchange.shifted_bound` reindex and estimate the off-diagonal terms. `Exchange.finite` separates finite losses from the use of the divisor and logarithmic bounds.
+
+Sections 3 and 4 are proved, including extensions of all three estimates. Five of the eight numbered statements remain open, including the large-prime-factor theorem.

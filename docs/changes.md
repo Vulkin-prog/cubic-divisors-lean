@@ -1,7 +1,5 @@
 # Mathematical and implementation changes
 
-## Source and scope
-
 ## Section 3 · the energy of the two reciprocals
 
 Write `g = gcd(q, |j|)` and `W = sqrt(q/N)`. For positive `N ≤ q`, `energy_strong` bounds the ordered quadruple count by a constant depending on ε times
@@ -37,9 +35,25 @@ This removes the intermediate change of modulus and the shortness check in the s
 
 The interval on differences can be separated by binary comparison. An equality of two finite labels costs one by character orthogonality. Comparing two integers below `2^k` reduces to comparing their integer halves, plus the case of equal halves and opposite final bits in the prescribed order. This costs at most `k`. The two endpoints and the additional congruence therefore cost at most `2(1 + floor(log₂(4M)))` for indices in `[1,M]` and `P ≤ M`.
 
-## Overall status
+## Section 4 · the full exchange estimate
 
-Both numbered results in Section 3 are proved, with stronger bounds. Six of the eight numbered statements remain open, including the large-prime-factor theorem.
+`Cubics.Exchange.lemma_4_1` proves the published bound and `exchange_strong` weakens the lower scale conditions to `1 ≤ P ≤ H` and `P ≤ q`. The upper bound `q ≤ H⁴` and `1 ≤ H₁ ≤ H` remain in place. The outer modulus runs over all integers in the dyadic range coprime to `q`. The interval common to the weights can be translated by any real amount. The constant depends only on ε and the common interval length constant. This extension is local to the lemma. Its effect on the ultimate exponent is undecided.
+
+Here is why the coprimality test on the outer modulus can be omitted from the off-diagonal analysis. Write `f_x = B + l x` and `δ(x,y) = (x−y)/p` for indices in the same class modulo `p`. For each such class of retained indices choose one element `t`, if there is one. When `p` is a nonunit modulo `q`, assign the artificial phase with argument
+
+    −a l δ(x,t) / (f_x f_t).
+
+The outer weight on those rows is zero. This preserves the initial sum before Cauchy–Schwarz. On a triple in one class, expand the numerators to obtain
+
+    δ(x,t) f_y − δ(y,t) f_x = δ(x,y) f_t.
+
+The difference of the assigned arguments therefore equals `−a l δ(x,y) / (f_x f_y)`, just as on the unit rows. After Cauchy–Schwarz every row can be counted with this same identity. The diagonal is counted before separating the label modulo `V`. This also eliminates the inclusion-exclusion cost on `p`.
+
+Only positive differences are reindexed, with the opposite order handled by complex conjugation. For a fixed positive shift `i` the common progression has at most `1 + floor((M−1)/i)` places when the integer interval has `M` places. The endpoint test is retained. The final summation uses the divisor bound for the harmonic sum of gcds.
+
+## Verification status
+
+Sections 3 and 4 are proved, including extensions of all three estimates. Five of the eight numbered statements remain open, including the large-prime-factor theorem.
 
 The cubic is fixed and need not be monic. The threshold may depend on the polynomial. Keep the two root weights independent, the dyadic interval open on the left and closed on the right, and the strict upper endpoint for the exponent.
 
