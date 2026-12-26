@@ -27,6 +27,16 @@ Thus the step has no cost on the first term inside the parenthesis and costs at 
 
 The alignment factor `conj(z)/z` is zero at `z = 0` under the division convention in Lean. Modulus at most one suffices throughout, including for the weighted fourth moment. There is no assumption that an inner sum is nonzero.
 
+## Section 4 · the separated sum
+
+Multiplication by `j` modulo `q` has fibres of size at most `g = gcd(q, |j|)`. Accordingly, the weighted fourth moment for numerator `a j` with `a` a unit is at most `g q E`. Combining with `energy_all` directly at modulus `q` gives `exchange_kernel` for every `0 < P ≤ min(N, q, H)`. Its bound is a constant depending on ε times
+
+    q^ε g N² ((H³ + q) / P⁴)^(1/8).
+
+This removes the intermediate change of modulus and the shortness check in the separated estimate. Both `a` and the undilated step must be units. The new statement concerns a single progression.
+
+The interval on differences can be separated by binary comparison. An equality of two finite labels costs one by character orthogonality. Comparing two integers below `2^k` reduces to comparing their integer halves, plus the case of equal halves and opposite final bits in the prescribed order. This costs at most `k`. The two endpoints and the additional congruence therefore cost at most `2(1 + floor(log₂(4M)))` for indices in `[1,M]` and `P ≤ M`.
+
 ## Overall status
 
 Both numbered results in Section 3 are proved, with stronger bounds. Six of the eight numbered statements remain open, including the large-prime-factor theorem.

@@ -21,3 +21,10 @@ public import CubicDivisors.AlignedSquares
 public import CubicDivisors.BilinearEnergy
 public import CubicDivisors.EighthRoot
 public import CubicDivisors.ReciprocalBilinear
+public import CubicDivisors.MultiplierFibres
+public import CubicDivisors.NonunitEighth
+public import CubicDivisors.ExchangeScale
+public import CubicDivisors.ExchangeKernel
+public import CubicDivisors.Rectangles
+public import CubicDivisors.EqualityMask
+public import CubicDivisors.OrderMask

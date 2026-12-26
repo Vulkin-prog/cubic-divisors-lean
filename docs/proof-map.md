@@ -28,4 +28,8 @@ An open section may contain checked intermediate results. Its full statement is 
 
 [ReciprocalBilinear.lean](../CubicDivisors/ReciprocalBilinear.lean) · `corollary_3_2` recovers the published bound and `bilinear_strong` gives the stronger version. `reciprocal_eq` identifies the actual reciprocal phase, `fourth_moment` uses exact orthogonality and `bilinear_eighth` handles arbitrary finite index sets.
 
+## Section 4 · intermediate results
+
+[ExchangeKernel.lean](../CubicDivisors/ExchangeKernel.lean) · `exchange_kernel` bounds the separated reciprocal kernel for a nonunit frequency. [OrderMask.lean](../CubicDivisors/OrderMask.lean) · `Rect.band_bound` imposes a dyadic window on the difference and a congruence class. The full estimate involving the periodic weight is pending.
+
 Both numbered results in Section 3 are proved, with stronger bounds. Six of the eight numbered statements remain open, including the large-prime-factor theorem.
