@@ -8,7 +8,7 @@ PDF SHA-256 · `a50e39a693f1b8d36dd6d3447fc69bc9cf416e9b792e6dbcd9e3af5766cab817
 
 The targets are the weighted two-divisor estimate for fixed irreducible cubic polynomials, its exponential-sum input, and the explicit lower density of integers producing a large prime factor.
 
-The 25 preliminary checks in `CubicDivisors.Seed` have been ported. All 8 numbered statements are open, including the large-prime-factor theorem. No Palomar submission has been made for this work.
+Lemma 3.1 has been proved in Lean, with a stronger bound on the gcd and an extension to long intervals. Seven of the eight numbered statements remain open, including the large-prime-factor theorem. No Palomar submission has been made for this work.
 
 [Proof map](docs/proof-map.md) · [Changes and limitations](docs/changes.md) · [Credits and licensing](NOTICE)
 
@@ -22,3 +22,5 @@ lake build
 ```
 
 The preliminary checks retain the author's CC BY 4.0 license. New code is licensed under Apache-2.0. OpenAI Codex (GPT-6) assisted with the port and verification.
+
+The pinned dependency [PrimeVariance](https://github.com/Vulkin-prog/prime-variance-lean/tree/ee507c1dca1c2d8ad825ade691d9069d1abea1ce) supplies a bound for the divisor count in positive powers of the argument. Its proof is independent of the zero results in that repository.

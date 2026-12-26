@@ -2,7 +2,24 @@
 
 ## Source and scope
 
-The 25 preliminary checks in `CubicDivisors.Seed` have been ported. All 8 numbered statements are open, including the large-prime-factor theorem.
+## Section 3 · the energy of the two reciprocals
+
+Write `g = gcd(q, |j|)` and `W = sqrt(q/N)`. For positive `N ≤ q`, `energy_strong` bounds the ordered quadruple count by a constant depending on ε times
+
+    q^ε (N² + g N^(7/2) / sqrt(q)).
+
+The first term has no gcd loss. The second loses a single power of `g`. Lemma 3.1 in the paper allows `g⁴` on both terms and requires `100 N ≤ q / gcd(q, j²)`. For arbitrary positive lengths, `energy_all` adds the term `g N⁴ / q` outside the first bound. These statements also allow zero step. They do not address an optimal gcd exponent.
+
+* A collision between two boxes only needs a multiplier difference `b` with `bj ≠ 0` modulo `q`. A unit denominator then forces each integer factor to be nonzero. We use the full period `q/g`. If `W ≥ 2g` the two box counts are the ceilings of `NW/(2g)` and `W/2`. Their product is strictly less than the period. Distinct indices suffice even when coefficient pairs coincide.
+* This gives `|A| NW ≤ 2qg` and `|C| W ≤ 2q`. For `A ≠ 0` there are at most `1 + 12gN/W` integer constants. A solution at fixed constant is determined by the sign and absolute value of a divisor of a nonzero integer of size at most `4q²`.
+* For `A = 0` take `r = q / gcd(q, |jC|)`. Then `W ≤ 2rg` and `f_x + f_y = 0` modulo `r`. Two such pairs with the same `x` satisfy `2 f_x (y−z) = 0` modulo `r`. Cancelling the unit `f_x` gives spacing at least `r/2`, also for even `r`. Counting over eligible divisors costs one divisor bound.
+* If `W < 2g`, periodicity gives `N³(1 + gN/q)` directly.
+
+The divisor estimate comes from `PrimeVariance.Divisors`. The remaining arguments above are included here. The original range and both original gcd factors are recovered explicitly by `lemma_3_1`.
+
+## Overall status
+
+Lemma 3.1 has been proved in Lean, with a stronger bound on the gcd and an extension to long intervals. Seven of the eight numbered statements remain open, including the large-prime-factor theorem.
 
 The cubic is fixed and need not be monic. The threshold may depend on the polynomial. Keep the two root weights independent, the dyadic interval open on the left and closed on the right, and the strict upper endpoint for the exponent.
 
