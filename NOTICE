@@ -1,0 +1,17 @@
+Two divisors of cubic polynomial values and the largest prime factor
+Brice Pouly. Original paper, version 1 (CC BY 4.0)
+https://doi.org/10.5281/zenodo.25660510
+https://hexagonmath.org/2612.08493v1
+
+New Lean code is licensed under Apache-2.0.
+The formalization was prepared with substantial assistance from OpenAI Codex (GPT-6).
+Dependencies retain their licenses and authorship.
+
+CubicDivisors/Seed.lean
+Brice Pouly, Cubics.lean (2026), CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+https://github.com/Vulkin-prog/liouville-chowla-c0/blob/98efd94fde15ea2bfac64b18701710b222b46bd0/recherche/cubics/Cubics.lean
+Original SHA-256 · 56df02fdcff6bf24c6348fec690f9d07573b421b4ee425cefd2aa42f2e51ad9a
+The initial checks are adapted to the Lean 4.37.1 module system.
+The original attribution and scope statement are preserved.
+The diagnostic commands are kept outside the proof library.

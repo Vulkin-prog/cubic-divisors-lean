@@ -1,0 +1,24 @@
+# Two divisors of cubic polynomial values and the largest prime factor
+
+[Zenodo v1](https://doi.org/10.5281/zenodo.25660510) · [Hexagon](https://hexagonmath.org/2612.08493v1) · [Published TeX sources](https://github.com/Vulkin-prog/liouville-chowla-c0/blob/98efd94fde15ea2bfac64b18701710b222b46bd0/publications/sources/cubics-sources.zip)
+
+PDF SHA-256 · `a50e39a693f1b8d36dd6d3447fc69bc9cf416e9b792e6dbcd9e3af5766cab817`
+
+## Lean formalization in progress
+
+The targets are the weighted two-divisor estimate for fixed irreducible cubic polynomials, its exponential-sum input, and the explicit lower density of integers producing a large prime factor.
+
+The 25 preliminary checks in `CubicDivisors.Seed` have been ported. All 8 numbered statements are open, including the large-prime-factor theorem. No Palomar submission has been made for this work.
+
+[Proof map](docs/proof-map.md) · [Changes and limitations](docs/changes.md) · [Credits and licensing](NOTICE)
+
+## Build
+
+Lean 4.37.1 and Mathlib v4.37.1 are pinned. Run the following in a fresh checkout.
+
+```sh
+lake exe cache get
+lake build
+```
+
+The preliminary checks retain the author's CC BY 4.0 license. New code is licensed under Apache-2.0. OpenAI Codex (GPT-6) assisted with the port and verification.
