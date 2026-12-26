@@ -111,4 +111,14 @@ bounds the losses on one dyadic block, including small index values.
 `Summation.weighted_area` sums the entire range uniformly in the integer
 controlling the prime support.
 
-The local root counts, §§3 and 4, §5, §6, and the support, radical and weighted area estimates in §7 are proved. The three main theorems and Lemma 2.1 remain open.
+### §7, fixed parameters
+
+[RowGrid.lean](../CubicDivisors/RowGrid.lean) and `Blocks.Grid` specify
+the projections, congruence data and multiplicities. `grid_identity`,
+`Grid.test` and `Grid.real_bound` apply the exchange estimate and then the
+real separation, summing the repeated fibres. `Sizes.outside` handles the
+complementary ranges. [UniformBill.lean](../CubicDivisors/UniformBill.lean)
+· `Blocks.Grid.uniform` is the common estimate. Its input is a product
+grid. Identifying the original sum with such grids is a separate step.
+
+The local root counts, §§3 and 4, §5, §6, and the weighted area and fixed-parameter estimates of §7 are proved. The three main theorems and Lemma 2.1 remain open.

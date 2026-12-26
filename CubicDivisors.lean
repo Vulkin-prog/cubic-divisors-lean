@@ -93,3 +93,14 @@ public import CubicDivisors.CombinedWeight
 public import CubicDivisors.PairPrice
 public import CubicDivisors.PairSum
 public import CubicDivisors.WeightedArea
+public import CubicDivisors.RowGrid
+public import CubicDivisors.GridSize
+public import CubicDivisors.GridWeights
+public import CubicDivisors.GridIdentity
+public import CubicDivisors.RescaleExchange
+public import CubicDivisors.GridTest
+public import CubicDivisors.SlowProduct
+public import CubicDivisors.RatioLoss
+public import CubicDivisors.ExceptionalPrice
+public import CubicDivisors.FrameScale
+public import CubicDivisors.UniformBill

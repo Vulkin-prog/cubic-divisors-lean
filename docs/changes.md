@@ -191,7 +191,26 @@ and `J ≤ A U³`. Dyadic endpoints and possible values of `d` both have
 prescribed prime support. The estimate concerns the primitive-pair
 sum and makes no assumption on the later cancellation in each group.
 
-The local root counts, §§3 and 4, §5, §6, and the support, radical and weighted area estimates in §7 are proved. The three main theorems and Lemma 2.1 remain open.
+## One cost for every group in §7
+
+At fixed parameters, sum the row weights with a common progression index
+and the column weights with a common modulus. The exchange identity then
+includes the multiplicities directly, with no ordering of the lists and
+no padding at missing positions. This works also after arbitrary bounded
+perturbations of the rows and columns, which gives the input for the
+Gaussian separation.
+
+Put `L=ℓ√(Q₀ H³/|Q|)`. Its exact identity `L² ℓ q=H³` makes it possible
+to use a single bound proportional to `P H 𝓑 L/l`. Within the range
+of the exchange estimate the lift costs at most the allowed factor of
+`b`. Outside it the elementary count suffices. For example, `q_*<P/b`
+implies `L²≥H/2` since `ℓ≤2H`. A modulus `q_*>H⁴` forces `b≫_F H`,
+and if `P/b<1` or `H/l<1` then `b>P`. The inequalities `√H 𝓑≥1` and
+`P 𝓑≥1` pay for these ranges. This group estimate assumes only
+`1≤P≤H`, the displayed size bounds and bounded projection multiplicities.
+It uses none of the four cuts of the article.
+
+The local root counts, §§3 and 4, §5, §6, and the weighted area and fixed-parameter estimates of §7 are proved. The three main theorems and Lemma 2.1 remain open.
 
 The cubic is fixed and need not be monic. The threshold may depend on the polynomial. Keep the two root weights independent, the dyadic interval open on the left and closed on the right, and the strict upper endpoint for the exponent.
 
