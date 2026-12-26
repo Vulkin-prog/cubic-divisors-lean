@@ -53,7 +53,29 @@ Only positive differences are reindexed, with the opposite order handled by comp
 
 ## Verification status
 
-Sections 3 and 4 are proved, including extensions of all three estimates. Five of the eight numbered statements remain open, including the large-prime-factor theorem.
+## Section 6. A single Gaussian integral in place of Fourier series
+
+The separation cost of the real phase remains O(√R) for |x| ≤ R and
+**all** |y| ≤ 1, including zero and negative y. Put z = 1 + iR. Then
+
+    e(xy) = (π/z)^(-1/2) exp(π²x²/z) ∫ e(xu) exp(−z(u−y)²) du.
+
+The integral is absolutely convergent. The factor depending on x is
+bounded by √(2R/π) exp(π²), because the real part of 1/z is 1/(1+R²).
+The other factor has absolute value at most exp(1−u²/2). This proves the
+required estimate without a partition by size, a cutoff, or a Fourier
+series. The displayed constant was chosen for convenience.
+
+Integrate this certificate on the compact support of Φ to get a first
+bound for its Fourier transform at σxy. At high frequency differentiate Φ
+and divide the resulting transform by 2πiσxy. The reciprocal is itself a
+product of two functions of separate variables. Each iteration therefore
+gains one power of (1+|σ|) once both |x| and |y| lie in [1/2,1].
+This proves the second assertion on both signs of each interval. The
+constant is independent of the two sampling sets. No change of the final
+largest-prime-factor exponent follows from this lemma alone.
+
+Sections 3 and 4 and Lemma 6.1 are proved, including extensions of all four estimates. Four of the eight numbered statements remain open, including the large-prime-factor theorem.
 
 The cubic is fixed and need not be monic. The threshold may depend on the polynomial. Keep the two root weights independent, the dyadic interval open on the left and closed on the right, and the strict upper endpoint for the exponent.
 

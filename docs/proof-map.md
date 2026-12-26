@@ -10,7 +10,7 @@ An open section may contain checked intermediate results. Its full statement is 
 | 3 | Two reciprocals on a progression | `lem:energy`, `cor:bil` | Both proved |
 | 4 | Replacing a modulus by a difference | `lem:exchange` | Proved |
 | 5 | A short representative of each cubic root | Supporting argument | Open |
-| 6 | Separating the parts of the phase | `lem:real` | Open |
+| 6 | Separating the parts of the phase | `lem:real` | Lemma 6.1 proved. Phase reduction in progress |
 | 7 | Summing over the cubic representatives | Supporting argument | Open |
 | 8 | Returning to the interval of integers | Supporting argument | Open |
 
@@ -34,4 +34,14 @@ An open section may contain checked intermediate results. Its full statement is 
 
 [ExchangeBound.lean](../CubicDivisors/ExchangeBound.lean) · `Exchange.lemma_4_1` is the full statement and `Exchange.exchange_strong` extends the range. `Exchange.translation` converts the sum over all integers on a common real interval. `Exchange.twisted_cs` keeps all labels together for the diagonal, using `Exchange.potential_sub` even on the added rows. `Exchange.positive_eq` and `Exchange.shifted_bound` reindex and estimate the off-diagonal terms. `Exchange.finite` separates finite losses from the use of the divisor and logarithmic bounds.
 
-Sections 3 and 4 are proved, including extensions of all three estimates. Five of the eight numbered statements remain open, including the large-prime-factor theorem.
+## Section 6. Separation on real intervals
+
+[RealSeparation.lean](../CubicDivisors/RealSeparation.lean) · `Separation.lemma_6_1`
+contains the two assertions of Lemma 6.1. `Separation.Cost` is an explicit
+certificate built from products and absolutely convergent superpositions.
+`Cost.test` applies a bound for separated weights to any finite paired sum.
+`factorization` computes the integral exactly. `wave_cost` and `rapid`
+include the extended sign ranges. The earlier algebraic reductions in §6
+use different arguments and are tracked separately.
+
+Sections 3 and 4 and Lemma 6.1 are proved, including extensions of all four estimates. Four of the eight numbered statements remain open, including the large-prime-factor theorem.

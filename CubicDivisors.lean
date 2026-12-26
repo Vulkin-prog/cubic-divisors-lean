@@ -43,3 +43,11 @@ public import CubicDivisors.ExchangeNormalization
 public import CubicDivisors.TwistedBound
 public import CubicDivisors.IntegerInterval
 public import CubicDivisors.ExchangeBound
+public import CubicDivisors.SeparationCost
+public import CubicDivisors.SeparationTest
+public import CubicDivisors.ComplexChirp
+public import CubicDivisors.GaussianPrice
+public import CubicDivisors.FourierPhase
+public import CubicDivisors.FourierDerivative
+public import CubicDivisors.FourierDecay
+public import CubicDivisors.RealSeparation
