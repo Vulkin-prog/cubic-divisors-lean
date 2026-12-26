@@ -131,4 +131,17 @@ coefficients. `zero_value` handles pairs missing from the source.
 `partition_sum` and `to_grid` express the full sum as a sum over independent
 products of two finite sets.
 
-The local root counts, §§3 and 4, §5, §6, and the weighted area, product decomposition and fixed-parameter estimates of §7 are proved. The three main theorems and Lemma 2.1 remain open.
+### §7. Complete summation
+
+`FixedConstants`, `Admissible` and `OuterScales` give uniform estimates on the
+frames that actually occur. `Multiplicity` bounds the coefficients and
+`GroupBound` applies `Blocks.Grid.uniform`. `Expansion.control_exists` in
+`Control` takes all loss
+bounds at the same polynomial scale. `KeySum` counts both residue labels.
+`LevelPrice` identifies the loss at a primitive direction. `RadicalSum`,
+`LevelSum` and `AllFrames` sum the bills. `ExponentialPrice` makes the eight
+powers of the loss explicit. `Exponential` proves `Expansion.theorem_1_3`
+with `M = H^3` and the original `Blocks.errorSize`, directly as the three sums
+over the two moduli and full roots.
+
+Theorem 1.3 and all four numbered results in §§3–7 are proved, as are the local root counts. Theorems 1.1 and 1.2 and Lemma 2.1 remain open.

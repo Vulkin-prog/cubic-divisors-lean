@@ -8,7 +8,7 @@ PDF SHA-256 · `a50e39a693f1b8d36dd6d3447fc69bc9cf416e9b792e6dbcd9e3af5766cab817
 
 The targets are the weighted two-divisor estimate for fixed irreducible cubic polynomials, its exponential-sum input, and the explicit lower density of integers producing a large prime factor.
 
-The local root counts, §§3 and 4, §5, §6, and the weighted area, product decomposition and fixed-parameter estimates of §7 are proved. The three main theorems and Lemma 2.1 remain open. No Palomar submission has been made for this work.
+Theorem 1.3 and all four numbered results in §§3–7 are proved, as are the local root counts. Theorems 1.1 and 1.2 and Lemma 2.1 remain open. No Palomar submission has been made for this work.
 
 [Proof map](docs/proof-map.md) · [Changes and limitations](docs/changes.md) · [Credits and licensing](NOTICE)
 

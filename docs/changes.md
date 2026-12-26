@@ -223,7 +223,28 @@ see the correct roots. All other pairs contribute zero. This argument
 never infers uniqueness of a root modulo `mb` from reductions modulo
 `m` and `b`.
 
-The local root counts, §§3 and 4, §5, §6, and the weighted area, product decomposition and fixed-parameter estimates of §7 are proved. The three main theorems and Lemma 2.1 remain open.
+### Theorem 1.3 without the exceptional cuts
+
+For an integral cubic irreducible over the rationals, `Expansion.theorem_1_3`
+proves the article's full estimate for all real `H ≥ 2`, `1 ≤ P ≤ H` and all
+nonzero integer frequencies up to `H³P` in absolute value. The weights may
+be arbitrary off their respective root sets. The extension below `H^(3/4)`
+does not give a new cancellation range.
+
+All four exclusions at the start of the sum in §7 can be avoided. We use
+the same bill for each frame even when its short sum is outside the range
+of the exchange estimate. The two labels over a frame cost at most `E²`,
+using the monic norm polynomial only at a squarefree modulus. The sum over
+`b` costs `E` by the coprime radical bound. The sum over primitive directions
+at each scale costs `E` by the projective area argument, including all
+small and large values of the binary cubic. The remaining scale sum costs
+`E` by the harmonic bound. The two signed integer coordinates `g,e` range over
+bounded sets. Together with a coefficient bounded by a constant times `E³`
+this costs `E⁸`, with `E ≤ C(A⁴H⁷)^(ε/56)` for constants depending only on the
+polynomial and ε. In particular there is no exceptional contribution to
+estimate after summing the bills.
+
+Theorem 1.3 and all four numbered results in §§3–7 are proved, as are the local root counts. Theorems 1.1 and 1.2 and Lemma 2.1 remain open.
 
 The cubic is fixed and need not be monic. The threshold may depend on the polynomial. Keep the two root weights independent, the dyadic interval open on the left and closed on the right, and the strict upper endpoint for the exponent.
 
