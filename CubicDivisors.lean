@@ -15,3 +15,9 @@ public import CubicDivisors.ReciprocalEnergy
 public import CubicDivisors.LongProgressions
 public import CubicDivisors.ShortProgressions
 public import CubicDivisors.EnergyBound
+public import CubicDivisors.WeightedFourier
+public import CubicDivisors.FourthMoment
+public import CubicDivisors.AlignedSquares
+public import CubicDivisors.BilinearEnergy
+public import CubicDivisors.EighthRoot
+public import CubicDivisors.ReciprocalBilinear

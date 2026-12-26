@@ -17,9 +17,19 @@ The first term has no gcd loss. The second loses a single power of `g`. Lemma 3.
 
 The divisor estimate comes from `PrimeVariance.Divisors`. The remaining arguments above are included here. The original range and both original gcd factors are recovered explicitly by `lemma_3_1`.
 
+## Section 3 · the bilinear sum
+
+For arbitrary positive `N ≤ q`, `bilinear_strong` bounds the absolute value of the sum in Corollary 3.2 by a constant depending on ε times
+
+    q^ε N² (q/N⁴ + g²/N)^(1/8).
+
+Thus the step has no cost on the first term inside the parenthesis and costs at most `g^(1/4)` on the whole bound. The original `g` factor is recovered explicitly. The weights may be arbitrary complex numbers of modulus at most one on the retained indices. The numerator is a unit. The inversion in `reciprocalSum` is the inverse of the product modulo `q`.
+
+The alignment factor `conj(z)/z` is zero at `z = 0` under the division convention in Lean. Modulus at most one suffices throughout, including for the weighted fourth moment. There is no assumption that an inner sum is nonzero.
+
 ## Overall status
 
-Lemma 3.1 has been proved in Lean, with a stronger bound on the gcd and an extension to long intervals. Seven of the eight numbered statements remain open, including the large-prime-factor theorem.
+Both numbered results in Section 3 are proved, with stronger bounds. Six of the eight numbered statements remain open, including the large-prime-factor theorem.
 
 The cubic is fixed and need not be monic. The threshold may depend on the polynomial. Keep the two root weights independent, the dyadic interval open on the left and closed on the right, and the strict upper endpoint for the exponent.
 
