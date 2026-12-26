@@ -89,3 +89,7 @@ public import CubicDivisors.ProjectiveGap
 public import CubicDivisors.ProjectiveBand
 public import CubicDivisors.SupportedRanges
 public import CubicDivisors.ProjectiveArea
+public import CubicDivisors.CombinedWeight
+public import CubicDivisors.PairPrice
+public import CubicDivisors.PairSum
+public import CubicDivisors.WeightedArea

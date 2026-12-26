@@ -174,7 +174,24 @@ Each range therefore contributes `O_F(1+T²/d)` per slope and root class.
 Dyadic lower endpoints are supported on the prime 2. When `v=0` the
 only possibilities are `u=±1`. No lower bound on `T` is needed.
 
-The local root counts, §§3 and 4, §5, §6, and the support, radical and strengthened area estimates of §7 are proved. The three main theorems and Lemma 2.1 remain open.
+## An integrable combined weight
+
+Write `n=|Q(u,v)|` for the primitive index and `d=[n]_m` for any
+prescribed support integer `m ≥ 1`. On any set of primitive pairs with
+`|v| ≤ 2U` and `1 ≤ n ≤ min(Y,A U³)` we obtain
+
+`∑ √(d U³/n) ≪_{F,ε} Y^ε A U²`,
+
+uniformly for `A ≥ 1`, `1/2 ≤ U ≤ Y`, `Y ≥ 2` and `m ≤ Y`.
+The two losses are paid simultaneously, without restrictions on `d`
+or a lower cutoff on `n`. For each dyadic block `J ≤ n < 2J` take
+`T³=2J` in the improved area estimate. Since `d ≤ 2J` the rounding
+term times the weight is at most `2U²`. For the volume term use `d ≥ 1`
+and `J ≤ A U³`. Dyadic endpoints and possible values of `d` both have
+prescribed prime support. The estimate concerns the primitive-pair
+sum and makes no assumption on the later cancellation in each group.
+
+The local root counts, §§3 and 4, §5, §6, and the support, radical and weighted area estimates in §7 are proved. The three main theorems and Lemma 2.1 remain open.
 
 The cubic is fixed and need not be monic. The threshold may depend on the polynomial. Keep the two root weights independent, the dyadic interval open on the left and closed on the right, and the strict upper endpoint for the exponent.
 

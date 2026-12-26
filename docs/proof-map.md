@@ -102,4 +102,13 @@ proves separation using the nonzero determinant. `dyadic_count` and
 · `Summation.projective_area` absorbs only dyadic endpoints and root classes
 into the arbitrarily small power.
 
-The local root counts, §§3 and 4, §5, §6, and the support, radical and strengthened area estimates of §7 are proved. The three main theorems and Lemma 2.1 remain open.
+### §7, the weighted pair sum
+
+[CombinedWeight.lean](../CubicDivisors/CombinedWeight.lean) · `charge`
+bounds the losses on one dyadic block, including small index values.
+[PairPrice.lean](../CubicDivisors/PairPrice.lean) defines `pricePair` and
+`PairRange`. [WeightedArea.lean](../CubicDivisors/WeightedArea.lean) ·
+`Summation.weighted_area` sums the entire range uniformly in the integer
+controlling the prime support.
+
+The local root counts, §§3 and 4, §5, §6, and the support, radical and weighted area estimates in §7 are proved. The three main theorems and Lemma 2.1 remain open.
