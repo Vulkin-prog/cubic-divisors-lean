@@ -75,7 +75,29 @@ This proves the second assertion on both signs of each interval. The
 constant is independent of the two sampling sets. No change of the final
 largest-prime-factor exponent follows from this lemma alone.
 
-Sections 3 and 4 and Lemma 6.1 are proved, including extensions of all four estimates. Four of the eight numbered statements remain open, including the large-prime-factor theorem.
+## An integral route to the pole in §5
+
+Let `G(U,V)` be the homogenization of the monic cubic, with coefficients
+`B,C,D`. The proofs use `Q=G(u−Bv,v)` and two polynomial identities
+
+* `(u−Bv)J(t)−vZ(t)=Q`,
+* `G(Z(t),J(t))=Q A(t)`.
+
+Consequently `Q` and `A(t)` cannot vanish for a nonzero pair if the cubic
+has no rational root. This avoids building an order and invoking the
+absence of intermediate fields. Evaluating at the residue gives the norm
+and Cramer divisibilities directly. The argument works with every integer
+lift and includes negative coefficients. `content_square` and `integer_k`
+perform the divisions over the integers. No inverse of `m` or of the content
+modulo the core of the index is used. The unit assertion holds even if
+the core shares primes with both. Explicit majorants are in `Sizes` and
+`RepresentativeBounds`. The lattice construction works for `H ≥ 2`.
+
+This proves the input used from §5. It does not purport to formalize the
+auxiliary field-theoretic interpretation of each determinant or the
+Vandermonde derivation of the three slopes.
+
+Sections 3 and 4, the representative and pole construction of §5 and Lemma 6.1 are proved. Four of the eight numbered statements remain open, including all three main theorems.
 
 The cubic is fixed and need not be monic. The threshold may depend on the polynomial. Keep the two root weights independent, the dyadic interval open on the left and closed on the right, and the strict upper endpoint for the exponent.
 

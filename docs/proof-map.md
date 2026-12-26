@@ -44,4 +44,17 @@ certificate built from products and absolutely convergent superpositions.
 include the extended sign ranges. The earlier algebraic reductions in §6
 use different arguments and are tracked separately.
 
-Sections 3 and 4 and Lemma 6.1 are proved, including extensions of all four estimates. Four of the eight numbered statements remain open, including the large-prime-factor theorem.
+### §5, one representative for each scaled root
+
+[Representative.lean](../CubicDivisors/Representative.lean) · `Lattice.representative`
+takes a root of the monic cubic, already multiplied by the leading coefficient,
+and `H³ < m ≤ 2H³`. In `Rep`, `u,v` are the **primitive** coordinates
+and `l` is the content. The exact quotient `Rep.k` takes a scaled lift.
+[UniformPole.lean](../CubicDivisors/UniformPole.lean) · `Rep.pole` and
+`Rep.denom_unit` hold with a single `centre` determined by the primitive
+pair and modulus. [RepresentativeBounds.lean](../CubicDivisors/RepresentativeBounds.lean)
+bounds the content, primitive pair, both indices, Cramer numerator and
+norm quotient. `Rep.recover` gives uniqueness of the modulus. The local
+multiplicity of roots needed when grouping representatives is separate.
+
+Sections 3 and 4, the representative and pole construction of §5 and Lemma 6.1 are proved. Four of the eight numbered statements remain open, including all three main theorems.

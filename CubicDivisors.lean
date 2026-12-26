@@ -51,3 +51,11 @@ public import CubicDivisors.FourierPhase
 public import CubicDivisors.FourierDerivative
 public import CubicDivisors.FourierDecay
 public import CubicDivisors.RealSeparation
+public import CubicDivisors.Nonvanishing
+public import CubicDivisors.ShortVector
+public import CubicDivisors.IntegerNorm
+public import CubicDivisors.Content
+public import CubicDivisors.Representative
+public import CubicDivisors.UniformPole
+public import CubicDivisors.Sizes
+public import CubicDivisors.RepresentativeBounds
