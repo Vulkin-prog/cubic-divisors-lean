@@ -97,7 +97,29 @@ This proves the input used from §5. It does not purport to formalize the
 auxiliary field-theoretic interpretation of each determinant or the
 Vandermonde derivation of the three slopes.
 
-Sections 3 and 4, the representative and pole construction of §5 and Lemma 6.1 are proved. Four of the eight numbered statements remain open, including all three main theorems.
+## One small character suffices in §6
+
+After absorbing the sign of `aQe/ℓ` into the frequency, write `V = w v` with
+`w` supported on `q` and `v` coprime to it. Put `D = t − ℓs₀` and `K` equal
+to the signed frequency times `k₀`, so that `D K ≡ A mod q`. Take a fixed
+inverse `I(D)` modulo `q w` and put `L = A I(v)` using the same modulus.
+The remainder
+
+`S = (K − v L I(D))/q`
+
+is an integer by the congruence modulo `q`. Thus the factor of modulus
+`q V` after splitting off `p` equals
+
+`e_V(S/p) e_{q w}(L/(pD))`.
+
+In particular the two small factors in the article can be combined
+without choosing a lift parameter `z_t` or splitting `q` from `w`.
+The two inverses are taken in the displayed moduli. Neither this step
+nor the unit argument excludes shared factors of `q` and `V`. The remaining
+character at `p` has its exact mask for coprimality with `m`. All signs
+and the modulus-one case are included.
+
+Sections 3 and 4, the representative construction of §5 and the separation in §6 are proved. The three main theorems and Lemma 2.1 remain open.
 
 The cubic is fixed and need not be monic. The threshold may depend on the polynomial. Keep the two root weights independent, the dyadic interval open on the left and closed on the right, and the strict upper endpoint for the exponent.
 

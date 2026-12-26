@@ -59,3 +59,13 @@ public import CubicDivisors.Representative
 public import CubicDivisors.UniformPole
 public import CubicDivisors.Sizes
 public import CubicDivisors.RepresentativeBounds
+public import CubicDivisors.SupportPart
+public import CubicDivisors.Inverses
+public import CubicDivisors.TwoCharacters
+public import CubicDivisors.SmallPhase
+public import CubicDivisors.Frame
+public import CubicDivisors.FrameUnits
+public import CubicDivisors.PeriodicFactor
+public import CubicDivisors.RealQuotient
+public import CubicDivisors.PhaseProduct
+public import CubicDivisors.FromRoot

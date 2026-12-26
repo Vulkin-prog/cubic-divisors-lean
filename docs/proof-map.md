@@ -57,4 +57,19 @@ bounds the content, primitive pair, both indices, Cramer numerator and
 norm quotient. `Rep.recover` gives uniqueness of the modulus. The local
 multiplicity of roots needed when grouping representatives is separate.
 
-Sections 3 and 4, the representative and pole construction of §5 and Lemma 6.1 are proved. Four of the eight numbered statements remain open, including all three main theorems.
+### §6, exact decomposition
+
+[SupportPart.lean](../CubicDivisors/SupportPart.lean) · `Lattice.Split`
+splits a positive integer uniquely according to a prescribed prime support.
+[SmallPhase.lean](../CubicDivisors/SmallPhase.lean) · `short_long` proves
+the combined small character identity, and `three_phases` includes the factor
+modulo `p`. [PhaseProduct.lean](../CubicDivisors/PhaseProduct.lean) ·
+`Frame.product` needs only row data and the two given reductions.
+[FromRoot.lean](../CubicDivisors/FromRoot.lean) · `Rep.valid`, `Rep.row`
+and `Rep.four_factors` produce the required data and phase from a chosen
+representative of a scaled root. `Frame.periodic` proves periodicity
+in `t`, `Frame.mask` enforces the condition on `m` and `Row.unit_star`
+proves invertibility after lifting. No assertion about distribution in
+the summation of §7 is used here.
+
+Sections 3 and 4, the representative construction of §5 and the separation in §6 are proved. The three main theorems and Lemma 2.1 remain open.
