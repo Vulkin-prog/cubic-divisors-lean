@@ -210,7 +210,20 @@ and if `P/b<1` or `H/l<1` then `b>P`. The inequalities `√H 𝓑≥1` and
 `1≤P≤H`, the displayed size bounds and bounded projection multiplicities.
 It uses none of the four cuts of the article.
 
-The local root counts, §§3 and 4, §5, §6, and the weighted area and fixed-parameter estimates of §7 are proved. The three main theorems and Lemma 2.1 remain open.
+## Exact reindexing at a composite product
+
+The partition starts with triples `(m,d,z)` for full roots `z` modulo
+`md`. The initial representative is a function only of `m` and `z mod m`.
+For each fixed frame, progression class and root modulo `b`, use the row
+and column projections of the actual set. A compatible pair in the two
+projections gives a unique triple by Chinese remaindering modulo `mb` and
+`p`. The prescribed splitting of `d` is recovered from the condition on
+the outside radical and the coprimality mask. The two coefficients still
+see the correct roots. All other pairs contribute zero. This argument
+never infers uniqueness of a root modulo `mb` from reductions modulo
+`m` and `b`.
+
+The local root counts, §§3 and 4, §5, §6, and the weighted area, product decomposition and fixed-parameter estimates of §7 are proved. The three main theorems and Lemma 2.1 remain open.
 
 The cubic is fixed and need not be monic. The threshold may depend on the polynomial. Keep the two root weights independent, the dyadic interval open on the left and closed on the right, and the strict upper endpoint for the exponent.
 

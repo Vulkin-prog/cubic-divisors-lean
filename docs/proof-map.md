@@ -121,4 +121,14 @@ complementary ranges. [UniformBill.lean](../CubicDivisors/UniformBill.lean)
 · `Blocks.Grid.uniform` is the common estimate. Its input is a product
 grid. Identifying the original sum with such grids is a separate step.
 
-The local root counts, §§3 and 4, §5, §6, and the weighted area and fixed-parameter estimates of §7 are proved. The three main theorems and Lemma 2.1 remain open.
+### §7, exact return to the original sum
+
+[FullRoots.lean](../CubicDivisors/FullRoots.lean) · `Expansion.as_triples` is
+the original sum. `forward`, `join` and `Link.unique` give the reindexing
+in both directions. `Link.exact_value` recovers the phase and both
+coefficients. `zero_value` handles pairs missing from the source.
+[Rectangularization.lean](../CubicDivisors/Rectangularization.lean) ·
+`partition_sum` and `to_grid` express the full sum as a sum over independent
+products of two finite sets.
+
+The local root counts, §§3 and 4, §5, §6, and the weighted area, product decomposition and fixed-parameter estimates of §7 are proved. The three main theorems and Lemma 2.1 remain open.
