@@ -8,7 +8,7 @@ PDF SHA-256 · `a50e39a693f1b8d36dd6d3447fc69bc9cf416e9b792e6dbcd9e3af5766cab817
 
 The targets are the weighted two-divisor estimate for fixed irreducible cubic polynomials, its exponential-sum input, and the explicit lower density of integers producing a large prime factor.
 
-Sections 3 and 4, the representative construction of §5 and the separation in §6 are proved. The three main theorems and Lemma 2.1 remain open. No Palomar submission has been made for this work.
+The local root counts, §§3 and 4, the representative construction of §5, §6 and the support and radical estimates in §7 are proved. The three main theorems and Lemma 2.1 remain open. No Palomar submission has been made for this work.
 
 [Proof map](docs/proof-map.md) · [Changes and limitations](docs/changes.md) · [Credits and licensing](NOTICE)
 
@@ -24,3 +24,5 @@ lake build
 The preliminary checks retain the author's CC BY 4.0 license. New code is licensed under Apache-2.0. OpenAI Codex (GPT-6) assisted with the port and verification.
 
 The pinned dependency [PrimeVariance](https://github.com/Vulkin-prog/prime-variance-lean/tree/ee507c1dca1c2d8ad825ade691d9069d1abea1ce) supplies a bound for the divisor count in positive powers of the argument. Its proof is independent of the zero results in that repository.
+
+The pinned dependency [PolynomialVisits](https://github.com/Vulkin-prog/polynomial-prime-visits-lean/tree/49465884d4260d85e59b2141fad6b8a79b706559) supplies the local polynomial root counts, including the uniform prime-power bound.

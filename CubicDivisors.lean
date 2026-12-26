@@ -69,3 +69,13 @@ public import CubicDivisors.PeriodicFactor
 public import CubicDivisors.RealQuotient
 public import CubicDivisors.PhaseProduct
 public import CubicDivisors.FromRoot
+public import CubicDivisors.DistinctPrimes
+public import CubicDivisors.SupportPrice
+public import CubicDivisors.SupportCount
+public import CubicDivisors.OuterRadical
+public import CubicDivisors.OuterHarmonic
+public import CubicDivisors.RootCRT
+public import CubicDivisors.LocalCounts
+public import CubicDivisors.MonicCounts
+public import CubicDivisors.MonicCubic
+public import CubicDivisors.OriginalCubic

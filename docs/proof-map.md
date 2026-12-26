@@ -72,4 +72,16 @@ in `t`, `Frame.mask` enforces the condition on `m` and `Row.unit_star`
 proves invertibility after lifting. No assertion about distribution in
 the summation of §7 is used here.
 
-Sections 3 and 4, the representative construction of §5 and the separation in §6 are proved. The three main theorems and Lemma 2.1 remain open.
+### Local counts in §2 and the divisor parameters in §7
+
+[OriginalCubic.lean](../CubicDivisors/OriginalCubic.lean) · `Summation.Cubic`
+records the hypotheses on the original integer polynomial. `Cubic.choose_rep`
+supplies a representative for every original root. [RootCRT.lean](../CubicDivisors/RootCRT.lean)
+keeps the full residue at a product. `Local.powers` and `Local.bound`
+in [LocalCounts.lean](../CubicDivisors/LocalCounts.lean) give both local
+bounds of §2. `index_local` treats the index polynomial and `cubic_rad_count`
+works with the monic norm polynomial. [OuterRadical.lean](../CubicDivisors/OuterRadical.lean)
+proves the exact splitting criterion. `support_bound` and [sum_inv_rad](../CubicDivisors/OuterHarmonic.lean)
+are uniform over all positive integers controlling the support.
+
+The local root counts, §§3 and 4, the representative construction of §5, §6 and the support and radical estimates in §7 are proved. The three main theorems and Lemma 2.1 remain open.

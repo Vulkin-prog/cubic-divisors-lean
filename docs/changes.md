@@ -119,7 +119,29 @@ nor the unit argument excludes shared factors of `q` and `V`. The remaining
 character at `p` has its exact mask for coprimality with `m`. All signs
 and the modulus-one case are included.
 
-Sections 3 and 4, the representative construction of §5 and the separation in §6 are proved. The three main theorems and Lemma 2.1 remain open.
+## Local counts and a finite substitute for the Euler product of §7
+
+The integer polynomial may have either leading sign. Irreducibility is
+required only after mapping to the rationals. Scaling by the actual
+leading coefficient gives the monic model directly. For local counts
+we use `PolynomialVisits.uniform_prime_power` at the pinned revision
+and prove the exact formula at a general modulus by Chinese remaindering.
+There is a separate bound uniform over all monic cubics on squarefree moduli.
+
+For `d > 0` let `r(d,b)` be the product of the distinct primes of `b` not
+dividing `d`. For each `ε > 0` and `L ≥ 1` we prove
+
+`∑_{b ≤ L} 1/r(d,b) ≪_ε (L²d)^ε (1 + log L)`,
+
+where the sum starts at one, and arbitrary subsets work as well. For
+fixed `l = r(d,b)` every prime divisor of `b` divides `d l`. A finite
+geometric estimate on the prime exponents bounds the size of that
+fibre by `O_ε((L d l)^ε)`. Sum `1/l` harmonically. This suffices even
+after dropping the factor `b^(−3/16)` in the second divisor sum of §7
+in the polynomially bounded range. There is no need to prove convergence
+of a second Euler product.
+
+The local root counts, §§3 and 4, the representative construction of §5, §6 and the support and radical estimates in §7 are proved. The three main theorems and Lemma 2.1 remain open.
 
 The cubic is fixed and need not be monic. The threshold may depend on the polynomial. Keep the two root weights independent, the dyadic interval open on the left and closed on the right, and the strict upper endpoint for the exponent.
 
