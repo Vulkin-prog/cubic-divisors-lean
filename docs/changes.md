@@ -141,7 +141,22 @@ after dropping the factor `b^(−3/16)` in the second divisor sum of §7
 in the polynomially bounded range. There is no need to prove convergence
 of a second Euler product.
 
-The local root counts, §§3 and 4, the representative construction of §5, §6 and the support and radical estimates in §7 are proved. The three main theorems and Lemma 2.1 remain open.
+## Geometry of the index form in §7
+
+The primitive index polynomial is a translate of the original monic
+cubic. Its separability gives three distinct slopes in the complex
+numbers. If `|Q(u,v)| ≤ T³` then one real part `r` of these slopes has
+
+`|u − r v| ≪ T³/(T+|v|)²`.
+
+To see this, choose a nearest factor. Its distance is at most `T` and
+both other distances are at least a constant times `|v|` by the triangle
+inequality. The displayed majorant sums to at most a constant times
+`T²+T` by telescoping. This gives the area bound for all `U ≥ 1` and
+`R > 0` without any horizontal bound on `u`, with explicit loss `d^ε`
+for the prescribed divisor `d`.
+
+The local root counts, §§3 and 4, §5, §6 and the area, support and radical estimates in §7 are proved. The three main theorems and Lemma 2.1 remain open.
 
 The cubic is fixed and need not be monic. The threshold may depend on the polynomial. Keep the two root weights independent, the dyadic interval open on the left and closed on the right, and the strict upper endpoint for the exponent.
 

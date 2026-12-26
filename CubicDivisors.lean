@@ -79,3 +79,9 @@ public import CubicDivisors.LocalCounts
 public import CubicDivisors.MonicCounts
 public import CubicDivisors.MonicCubic
 public import CubicDivisors.OriginalCubic
+public import CubicDivisors.IndexSlopes
+public import CubicDivisors.SlopeDistance
+public import CubicDivisors.IndexClasses
+public import CubicDivisors.VerticalSum
+public import CubicDivisors.VerticalCount
+public import CubicDivisors.AreaEstimate

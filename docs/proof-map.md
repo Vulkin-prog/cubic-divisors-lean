@@ -84,4 +84,14 @@ works with the monic norm polynomial. [OuterRadical.lean](../CubicDivisors/Outer
 proves the exact splitting criterion. `support_bound` and [sum_inv_rad](../CubicDivisors/OuterHarmonic.lean)
 are uniform over all positive integers controlling the support.
 
-The local root counts, §§3 and 4, the representative construction of §5, §6 and the support and radical estimates in §7 are proved. The three main theorems and Lemma 2.1 remain open.
+### §7, area of a sublevel set
+
+[IndexSlopes.lean](../CubicDivisors/IndexSlopes.lean) · `Summation.slopes`
+gives the complex factorization. The argument through `width_cover` and
+`width_int` in [VerticalSum.lean](../CubicDivisors/VerticalSum.lean)
+also covers zero vertical coordinate. `primitive_class` reduces a primitive
+pair to a root of the index polynomial for arbitrary divisors.
+[AreaEstimate.lean](../CubicDivisors/AreaEstimate.lean) · `area` and
+`area_ratio` give the bound in two normalizations.
+
+The local root counts, §§3 and 4, §5, §6 and the area, support and radical estimates in §7 are proved. The three main theorems and Lemma 2.1 remain open.
