@@ -85,3 +85,7 @@ public import CubicDivisors.IndexClasses
 public import CubicDivisors.VerticalSum
 public import CubicDivisors.VerticalCount
 public import CubicDivisors.AreaEstimate
+public import CubicDivisors.ProjectiveGap
+public import CubicDivisors.ProjectiveBand
+public import CubicDivisors.SupportedRanges
+public import CubicDivisors.ProjectiveArea

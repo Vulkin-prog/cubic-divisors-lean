@@ -94,4 +94,12 @@ pair to a root of the index polynomial for arbitrary divisors.
 [AreaEstimate.lean](../CubicDivisors/AreaEstimate.lean) · `area` and
 `area_ratio` give the bound in two normalizations.
 
-The local root counts, §§3 and 4, §5, §6 and the area, support and radical estimates in §7 are proved. The three main theorems and Lemma 2.1 remain open.
+### §7, stronger primitive-pair count
+
+[ProjectiveGap.lean](../CubicDivisors/ProjectiveGap.lean) · `projective_gap`
+proves separation using the nonzero determinant. `dyadic_count` and
+`projective_raw` give the finite estimate. [ProjectiveArea.lean](../CubicDivisors/ProjectiveArea.lean)
+· `Summation.projective_area` absorbs only dyadic endpoints and root classes
+into the arbitrarily small power.
+
+The local root counts, §§3 and 4, §5, §6, and the support, radical and strengthened area estimates of §7 are proved. The three main theorems and Lemma 2.1 remain open.

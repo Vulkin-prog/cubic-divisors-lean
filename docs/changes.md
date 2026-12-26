@@ -156,7 +156,25 @@ inequality. The displayed majorant sums to at most a constant times
 `R > 0` without any horizontal bound on `u`, with explicit loss `d^ε`
 for the prescribed divisor `d`.
 
-The local root counts, §§3 and 4, §5, §6 and the area, support and radical estimates in §7 are proved. The three main theorems and Lemma 2.1 remain open.
+## Improving the rounding term in the area estimate
+
+For `2U ≥ 1`, `T > 0` and an arbitrary prescribed divisor `d ≥ 1`,
+the count of primitive pairs with `|v| ≤ 2U`, `d ∣ Q(u,v)` and
+`|Q(u,v)| ≤ T³` is at most
+
+`C(F,ε) (4Ud)^ε (1 + T²/d)`.
+
+The vertical estimate above had a cost proportional to `U` in place of
+one. To obtain the new bound, fix the sign of a nonzero `v`, a dyadic
+range `J ≤ |v| < 2J`, a slope and a root class modulo `d`. Two different
+primitive pairs have distinct quotients `u/v`, with a nonzero determinant
+divisible by `d`. Thus the quotients are spaced by at least `d/(4J²)`.
+The width estimate confines them to an interval of length `O_F(T²/J²)`.
+Each range therefore contributes `O_F(1+T²/d)` per slope and root class.
+Dyadic lower endpoints are supported on the prime 2. When `v=0` the
+only possibilities are `u=±1`. No lower bound on `T` is needed.
+
+The local root counts, §§3 and 4, §5, §6, and the support, radical and strengthened area estimates of §7 are proved. The three main theorems and Lemma 2.1 remain open.
 
 The cubic is fixed and need not be monic. The threshold may depend on the polynomial. Keep the two root weights independent, the dyadic interval open on the left and closed on the right, and the strict upper endpoint for the exponent.
 
