@@ -168,4 +168,13 @@ constants. In `MaximalIntervals`, `Interval.maximal_strong` is the
 general form and `Interval.theorem_1_2` uses exactly the article's families
 of intervals in both orientations.
 
-Theorems 1.2 and 1.3, the four numbered results in §§3–7 and the local root counts are proved. Theorem 1.1 and Lemma 2.1 remain open.
+### §2. The prime measure
+
+`IdealLog`, `IdealOrders` and `BallRemainder` use the actual multiplicity of
+each prime ideal. `PrimeErrors`, `InertiaRemainder` and `IdealAsymptotic`
+estimate the remainders. `LogLaw` yields the degree-one logarithmic law.
+`RootLog` transfers it, with the provenance recorded in NOTICE.
+`PrimeAverage.irreducible_log` and `PrimeAverage.LogLaw.uniform` give the
+closed-interval cumulative estimate with the floor at each endpoint.
+
+Theorems 1.2 and 1.3, the four numbered results in §§3–7, the local root counts and the cumulative logarithmic prime law of §2 are proved. Theorem 1.1 and Lemma 2.1 remain open.

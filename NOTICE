@@ -23,3 +23,8 @@ Original notices and attributions are preserved in that dependency.
 Targeted imports from Brice Pouly’s PolynomialVisits (Apache-2.0).
 https://github.com/Vulkin-prog/polynomial-prime-visits-lean/tree/49465884d4260d85e59b2141fad6b8a79b706559
 Original notices and attributions are preserved in that dependency.
+
+CubicDivisors/RootLog.lean adapts the transfer proofs from
+PolynomialVisits/PrimeLaw.lean, IntegralGenerator.lean,
+NormalizeRoots.lean and RootField.lean at the revision above.
+The adaptation transfers the logarithmic prime average.

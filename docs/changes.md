@@ -276,7 +276,28 @@ multiplying the window multiplier by `B √(1+2|h|X/K)` costs at most
 frequency range actually tested is `1 ≤ |h| ≤ floor H`. No transition
 between large and small X is needed.
 
-Theorems 1.2 and 1.3, the four numbered results in §§3–7 and the local root counts are proved. Theorem 1.1 and Lemma 2.1 remain open.
+### A weaker input suffices for §2
+
+We prove the convergence of the distribution functions of the logarithmic
+prime measures uniformly on [0,1], for any integral polynomial irreducible
+over the rationals. We do not need the prime ideal theorem or the stronger
+auxiliary assertion (pit). The input is the asymptotic count of integral
+ideals of bounded norm in Mathlib and Chebyshev's bound for rational primes.
+
+Indeed the logarithm of the norm, summed over all nonzero ideals of norm
+up to n, is asymptotic to `c n log n`. The elementary inequality
+`log(n/t) ≤ ε n/t + |log ε|` controls the loss using the harmonic ideal sum.
+On expanding the logarithm over prime ideals, the contribution of the first
+power of each prime ideal P is its logarithmic norm times the number of
+ideals of norm at most `n/NP`. Uniformly in P this count is
+`c n/NP + O(ε n/NP + C(ε))`. The sum of the constant errors costs
+`O_ε(n)` by Chebyshev. Higher powers and higher residue degrees are controlled
+by the convergent sum of `log(p)/p²`. Letting ε go to zero gives the required
+first logarithmic moment. The transfer from degree-one primes to polynomial
+roots uses the integral normalization and conductor argument from
+PolynomialVisits.
+
+Theorems 1.2 and 1.3, the four numbered results in §§3–7, the local root counts and the cumulative logarithmic prime law of §2 are proved. Theorem 1.1 and Lemma 2.1 remain open.
 
 The cubic is fixed and need not be monic. The threshold may depend on the polynomial. Keep the two root weights independent, the dyadic interval open on the left and closed on the right, and the strict upper endpoint for the exponent.
 

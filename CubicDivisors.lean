@@ -154,3 +154,12 @@ public import CubicDivisors.SourceCount
 public import CubicDivisors.ExponentialTests
 public import CubicDivisors.LogarithmicPrice
 public import CubicDivisors.MaximalIntervals
+public import CubicDivisors.IdealLog
+public import CubicDivisors.IdealOrders
+public import CubicDivisors.BallRemainder
+public import CubicDivisors.PrimeErrors
+public import CubicDivisors.InertiaRemainder
+public import CubicDivisors.IdealAsymptotic
+public import CubicDivisors.LogLaw
+public import CubicDivisors.RootLog
+public import CubicDivisors.PrimeDistribution
