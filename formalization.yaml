@@ -1,0 +1,118 @@
+version: v0.4
+project:
+  name: Two divisors of cubic polynomial values and the largest prime factor
+  description: >-
+    Fix a cubic polynomial F with integer coefficients, irreducible
+    over the rationals. For 0 ≤ c < 1/4976, the lower limit as X tends
+    to infinity of the number of integers X < n ≤ 2X for which |F(n)|
+    has a prime factor exceeding n^(1+c), divided by X, is greater
+    than (1/2488 − 2c)/(1 − 2c). At c = 1/5000 the exact integral
+    gives a lower limit greater than 1/503689. Both bounds are uniform
+    in the choice of polynomial, with the polynomial fixed in the
+    limit. We prove a maximal estimate for divisors md of F(n) with
+    independent weights on the two roots, including the region where
+    md exceeds X. The proof uses short representatives for cubic roots,
+    a change of modulus by differencing, estimates for the energy of
+    reciprocals in progressions and a count of ordered lists of primes.
+  authors:
+    - name: Brice Pouly
+      github: Vulkin-prog
+      orcid: "0009-0008-8491-2467"
+  responsible_maintainers:
+    - name: Brice Pouly
+      github: Vulkin-prog
+      orcid: "0009-0008-8491-2467"
+  license: Apache-2.0
+classification:
+  arxiv: [math.NT]
+  msc2020: [11N32, 11N37, 11L07, 11R16]
+sources:
+  - title: Two divisors of cubic polynomial values and the largest prime factor
+    authors:
+      - name: Brice Pouly
+        github: Vulkin-prog
+        orcid: "0009-0008-8491-2467"
+    id: https://doi.org/10.5281/zenodo.25660510
+    type: paper
+    relationship: formalizes
+    location: >-
+      First edition. Theorems 1.1, 1.2 and 1.3, Lemmas 2.1, 3.1, 4.1
+      and 6.1, Corollary 3.2 and consequences in Sections 1 and 2.
+    license: CC-BY-4.0
+    note: >-
+      The first edition gives a lower bound of 1/1859256 at c = 1/5000.
+      The formal proof recovers it and uses different weights, a new
+      cutoff and exact polynomial integration to improve the bound.
+      A logarithmically weighted prime average suffices for the limiting
+      argument. The initial finite checks are credited in NOTICE.
+  - title: Large prime factors of irreducible polynomial values
+    authors: [X. Hu]
+    id: https://hexagonmath.org/2612.08072v3
+    type: paper
+    relationship: background
+    note: The differencing step leading to arithmetic progressions.
+  - title: The largest prime factor of X³+2
+    authors: [D. R. Heath-Brown]
+    id: https://doi.org/10.1112/plms/82.3.554
+    type: paper
+    relationship: background
+    note: The large prime factor problem and the excess of small prime mass.
+  - title: Kloosterman sums in residue rings
+    authors: [J. Bourgain, M. Z. Garaev]
+    id: https://doi.org/10.4064/aa164-1-4
+    type: paper
+    relationship: background
+    note: Additive energy of reciprocals in a residue ring.
+related_formalizations:
+  - id: https://github.com/Vulkin-prog/prime-variance-lean/tree/ee507c1dca1c2d8ad825ade691d9069d1abea1ce
+    relationship: builds-on
+    note: Bound on the divisor count in positive powers of its argument.
+  - id: https://github.com/Vulkin-prog/polynomial-prime-visits-lean/tree/49465884d4260d85e59b2141fad6b8a79b706559
+    relationship: builds-on
+    note: >-
+      Congruence roots, uniform bounds at prime powers and the transfer
+      from prime ideals to roots of a polynomial over the rationals.
+  - id: https://github.com/Vulkin-prog/conductor-cutoffs-lean/tree/2295b9417c0064df37517d645bb18add798ca964
+    relationship: other
+    note: Verification tools and preflight workflow.
+  - id: https://github.com/Vulkin-prog/two-prime-residues-lean/tree/d10c6c135cae8eb9598592ce1e4bd730a51b7ca0
+    relationship: other
+    note: Source checks and comparison tools.
+automation:
+  methods:
+    - method: agent
+      framework: Codex
+      models: [OpenAI GPT-6]
+      tool_setup: Lean 4.37.1 and Mathlib v4.37.1 at 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf.
+      prompting_notes: >-
+        Brice Pouly requested a complete formalization with one public
+        entry, reuse of available libraries and a record of changes.
+        The agent developed and checked proofs, adapted existing code
+        and prepared statements, documentation, tests and metadata.
+  notes: >-
+    The original paper discloses substantial assistance from OpenAI
+    language models in the research and exposition.
+review:
+  status: agent-reviewed
+  notes: >-
+    The agent compared quantifiers, ranges, dependence of constants
+    and normalizations with the first edition, checked the exported
+    types and definitions, and audited transitive proof dependencies.
+    Independent human review of the Lean proofs is not claimed.
+scope: >-
+  The 36 comparison targets in CubicValues cover all eight numbered
+  results in the first edition, including the three parts of Lemma 2.1.
+  They include the stated numerical bound, both orientations of the
+  divisor estimate, compact regions, divisor weights, and strengthened
+  estimates in Sections 1 to 4. The permitted axioms are propext,
+  Classical.choice and Quot.sound.
+known_gaps:
+  - >-
+    The proof only needs the cumulative sum of ρ(p) log p / p,
+    where ρ(p) counts roots modulo p. It does not formalize the
+    prime ideal theorem quoted for comparison in Section 2 or the
+    historical results cited in Section 1.
+  - >-
+    The polynomial is fixed before the limit is taken. No uniform
+    threshold in X over all polynomials and no optimality claim for
+    the numerical bounds are asserted.

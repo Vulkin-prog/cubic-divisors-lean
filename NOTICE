@@ -28,3 +28,17 @@ CubicDivisors/RootLog.lean adapts the transfer proofs from
 PolynomialVisits/PrimeLaw.lean, IntegralGenerator.lean,
 NormalizeRoots.lean and RootField.lean at the revision above.
 The adaptation transfers the logarithmic prime average.
+
+CubicChallenge.lean and CubicSolution.lean
+The definitions cubic and idx and the statement of triangular_band
+are adapted from Brice Pouly's Cubics.lean credited above (CC BY 4.0).
+They are presented in the comparison namespace with adjusted notation.
+The definition congruenceRoots is adapted from PolynomialVisits/ResidueRoots.lean
+at the revision above (Apache-2.0).
+
+scripts/ and .github/workflows/palomar.yml
+The verification scripts and workflow are adapted from the following
+Apache-2.0 projects by Brice Pouly with OpenAI Codex assistance.
+https://github.com/Vulkin-prog/conductor-cutoffs-lean/tree/2295b9417c0064df37517d645bb18add798ca964
+https://github.com/Vulkin-prog/two-prime-residues-lean/tree/d10c6c135cae8eb9598592ce1e4bd730a51b7ca0
+The adaptations select the modules, targets and documentation for this paper.

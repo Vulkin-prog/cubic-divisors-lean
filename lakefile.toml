@@ -1,6 +1,6 @@
 name = "CubicDivisors"
 version = "0.1.0"
-defaultTargets = ["CubicDivisors"]
+defaultTargets = ["CubicSolution"]
 
 [[require]]
 name = "mathlib"
@@ -19,4 +19,12 @@ rev = "49465884d4260d85e59b2141fad6b8a79b706559"
 
 [[lean_lib]]
 name = "CubicDivisors"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "CubicChallenge"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "CubicSolution"
 leanOptions = { autoImplicit = false }

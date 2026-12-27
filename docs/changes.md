@@ -1,5 +1,19 @@
 # Mathematical and implementation changes
 
+## Scope
+
+All eight numbered results have Lean proofs, as do the divisor-weighted
+and compact-region consequences of Theorem 1.2. The [comparison table](statements.md)
+distinguishes the published statements from their extensions. The cubic
+is fixed and need not be monic. The threshold may depend on the polynomial.
+The proofs keep the root weights independent, use the dyadic interval open
+on the left and closed on the right, and retain the strict upper endpoint
+for a positive lower bound.
+
+The author's [Lean 4.35.0 checks](https://github.com/Vulkin-prog/liouville-chowla-c0/blob/98efd94fde15ea2bfac64b18701710b222b46bd0/recherche/cubics/Cubics.lean) are now compiled as an exposed module under Lean 4.37.1. All 25 declarations were checked individually for axioms. The verification commands have been separated from the library. There is no change to the original proofs or their hypotheses.
+
+The library recovers the first edition and proves the extensions below. No revised manuscript is hosted here.
+
 ## Section 3 · the energy of the two reciprocals
 
 Write `g = gcd(q, |j|)` and `W = sqrt(q/N)`. For positive `N ≤ q`, `energy_strong` bounds the ordered quadruple count by a constant depending on ε times
@@ -37,7 +51,7 @@ The interval on differences can be separated by binary comparison. An equality o
 
 ## Section 4 · the full exchange estimate
 
-`Cubics.Exchange.lemma_4_1` proves the published bound and `exchange_strong` weakens the lower scale conditions to `1 ≤ P ≤ H` and `P ≤ q`. The upper bound `q ≤ H⁴` and `1 ≤ H₁ ≤ H` remain in place. The outer modulus runs over all integers in the dyadic range coprime to `q`. The interval common to the weights can be translated by any real amount. The constant depends only on ε and the common interval length constant. This extension is local to the lemma. Its effect on the ultimate exponent is undecided.
+`Cubics.Exchange.lemma_4_1` proves the published bound and `exchange_strong` weakens the lower scale conditions to `1 ≤ P ≤ H` and `P ≤ q`. The upper bound `q ≤ H⁴` and `1 ≤ H₁ ≤ H` remain in place. The outer modulus runs over all integers in the dyadic range coprime to `q`. The interval common to the weights can be translated by any real amount. The constant depends only on ε and the common interval length constant. This extension is local to the lemma. The numerical improvement to Theorem 1.1 comes from the weights and the cutoff in Section 2.
 
 Here is why the coprimality test on the outer modulus can be omitted from the off-diagonal analysis. Write `f_x = B + l x` and `δ(x,y) = (x−y)/p` for indices in the same class modulo `p`. For each such class of retained indices choose one element `t`, if there is one. When `p` is a nonunit modulo `q`, assign the artificial phase with argument
 
@@ -50,8 +64,6 @@ The outer weight on those rows is zero. This preserves the initial sum before Ca
 The difference of the assigned arguments therefore equals `−a l δ(x,y) / (f_x f_y)`, just as on the unit rows. After Cauchy–Schwarz every row can be counted with this same identity. The diagonal is counted before separating the label modulo `V`. This also eliminates the inclusion-exclusion cost on `p`.
 
 Only positive differences are reindexed, with the opposite order handled by complex conjugation. For a fixed positive shift `i` the common progression has at most `1 + floor((M−1)/i)` places when the integer interval has `M` places. The endpoint test is retained. The final summation uses the divisor bound for the harmonic sum of gcds.
-
-## Verification status
 
 ## Section 6. A single Gaussian integral in place of Fourier series
 
@@ -377,7 +389,7 @@ The proof of `Mass.gain_mean` permits a change of weight provided
 that the extra prime and the subtraction use exactly the same weight.
 We use positive tangent lines below the three rational functions on
 the indicated ranges. Their errors have explicit nonnegative quadratic
-factors. This will give polynomial integrands after the last prime
+factors. This gives polynomial integrands after the last prime
 is integrated out.
 
 The separation between the two intervals in the second row is now
@@ -428,11 +440,3 @@ On each compact subset of the open triangle we obtain a uniform
 saving `X^(1−η)` even with those divisor weights, and in both directions.
 For a point (r,s) in the compact set, the proof uses the upper bounds
 `H³ ≤ X^r` and `P ≤ X^s`, so the two scales need not be exact powers.
-
-All eight numbered results have Lean proofs, as do the divisor-weighted and compact-region consequences of Theorem 1.2. The Palomar comparison is in preparation.
-
-The cubic is fixed and need not be monic. The threshold may depend on the polynomial. Keep the two root weights independent, the dyadic interval open on the left and closed on the right, and the strict upper endpoint for the exponent.
-
-The author's [Lean 4.35.0 checks](https://github.com/Vulkin-prog/liouville-chowla-c0/blob/98efd94fde15ea2bfac64b18701710b222b46bd0/recherche/cubics/Cubics.lean) are now compiled as an exposed module under Lean 4.37.1. All 25 declarations were checked individually for axioms. The verification commands have been separated from the library. There is no change to the original proofs or their hypotheses.
-
-The port leaves the published claims unchanged. No revised manuscript is hosted here.

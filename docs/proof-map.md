@@ -1,26 +1,26 @@
 # Proof map for cubics
 
 The table follows the section order and source labels of [the published article](https://doi.org/10.5281/zenodo.25660510).
-An open section may contain checked intermediate results. Its full statement is still pending.
+See [the list of comparison statements](statements.md) for links to the statements, their proofs and the original library results.
 
 | Section | Subject | Article labels | Status |
 | --- | --- | --- | --- |
-| 1 | Two divisors beyond the length of the interval | `th:large`, `th:count`, `th:exp` | Open |
-| 2 | The mass supplied by two and three primes | `lem:lists` | Open |
+| 1 | Two divisors beyond the length of the interval | `th:large`, `th:count`, `th:exp` | Proved |
+| 2 | The mass supplied by two and three primes | `lem:lists` | Proved |
 | 3 | Two reciprocals on a progression | `lem:energy`, `cor:bil` | Both proved |
 | 4 | Replacing a modulus by a difference | `lem:exchange` | Proved |
-| 5 | A short representative of each cubic root | Supporting argument | Open |
-| 6 | Separating the parts of the phase | `lem:real` | Lemma 6.1 proved. Phase reduction in progress |
-| 7 | Summing over the cubic representatives | Supporting argument | Open |
-| 8 | Returning to the interval of integers | Supporting argument | Open |
+| 5 | A short representative of each cubic root | Supporting argument | Proved |
+| 6 | Separating the parts of the phase | `lem:real` | Lemma and phase reduction proved |
+| 7 | Summing over the cubic representatives | Supporting argument | Proved |
+| 8 | Returning to the interval of integers | Supporting argument | Proved |
 
 ## Preliminary verifications
 
 [Seed.lean](../CubicDivisors/Seed.lean) keeps the original namespace `Cubics`.
 
-* §§5–6 · `index_columns` through `shared_pole` verify identities for representatives and individual divisibilities. Existence and uniform counting of the representatives still require proof.
-* §§1–2 · `amgm3` through `numerical_density` verify the finite covering bound, numerical inequalities and the conversion from an assumed mass inequality. The required limiting mass is open.
-* §§3–4 and 7–8 · `annihilator` through `triangular_band` check finite level equations, the algebra of exchange and inequalities between parameters. The energy estimate is supplied below. The bilinear bound is also proved below. The sum over cubic roots remains open.
+* §§5–6 · `index_columns` through `shared_pole` verify identities for representatives and individual divisibilities. The proof of existence is in §5 below. The uniform count is in §7.
+* §§1–2 · `amgm3` through `numerical_density` verify the finite covering bound, numerical inequalities and the conversion from an assumed mass inequality. The proof of the required lower bound on the limiting mass is in the modules described below.
+* §§3–4 and 7–8 · `annihilator` through `triangular_band` check finite level equations, the algebra of exchange and inequalities between parameters. The library now proves the energy bound, its bilinear consequence and the weighted sum over cubic roots.
 
 ## Full proofs in Section 3
 
@@ -254,5 +254,3 @@ The count in `Mass.relative` uses `X < n ≤ 2X` and divides by X.
 coefficients. `DivisorMaximal` gives `Interval.weighted_maximal`
 and `CompactSaving` gives `Interval.compact_saving` for the two
 orientations simultaneously.
-
-All eight numbered results have Lean proofs, as do the divisor-weighted and compact-region consequences of Theorem 1.2. The Palomar comparison is in preparation.
