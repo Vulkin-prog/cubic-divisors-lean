@@ -229,4 +229,12 @@ the three tests with their rational linear coefficients.
 AM–GM and coverage results from `Seed` to obtain
 `Charge.net_charge` and `Charge.surplus_bound`.
 
-Seven of the eight numbered results are proved. The pointwise estimate for all three choices in Theorem 1.1 is proved. The integral lower bound for their mean remains open.
+### §2. The mean surplus
+
+`TestSupport` and `TestEstimates` check the hypotheses of the
+list limits. `MarginalIntegral` and `TestGain` prove exact cancellation.
+`TestBoundaries` and `TestShapes` verify the three actual tests.
+`SurplusMean` gives `Charge.surplus_mean` with three integral terms,
+and `Charge.density_from_table`.
+
+Seven of the eight numbered results are proved. Theorem 1.1 has been reduced to the numerical comparison of three explicit integrals.

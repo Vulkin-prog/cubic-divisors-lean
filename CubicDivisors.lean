@@ -210,3 +210,10 @@ public import CubicDivisors.RowTests
 public import CubicDivisors.SingleCharge
 public import CubicDivisors.PairCharges
 public import CubicDivisors.AllocationSum
+public import CubicDivisors.TestSupport
+public import CubicDivisors.TestEstimates
+public import CubicDivisors.MarginalIntegral
+public import CubicDivisors.TestGain
+public import CubicDivisors.TestBoundaries
+public import CubicDivisors.TestShapes
+public import CubicDivisors.SurplusMean

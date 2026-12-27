@@ -387,7 +387,16 @@ calculation still hold. `Charge.surplus_bound` deducts the small
 prime already chosen in the third row. It covers the empty list
 and a zero total above a quarter.
 
-Seven of the eight numbered results are proved. The pointwise estimate for all three choices in Theorem 1.1 is proved. The integral lower bound for their mean remains open.
+### §2. Cancellation in the limiting integral
+
+The integral of the test with the extra prime is computed by Fubini.
+After the subtraction the factor multiplying the test is precisely
+the height of the triangle. The proof checks the null boundaries for the
+two individual coordinates and their sum. Each subtraction is supported
+in the closed simplex with margin one fifth. The nonnegative tests that
+include the extra prime use the full open domain from Lemma 2.1.
+
+Seven of the eight numbered results are proved. Theorem 1.1 has been reduced to the numerical comparison of three explicit integrals.
 
 The cubic is fixed and need not be monic. The threshold may depend on the polynomial. Keep the two root weights independent, the dyadic interval open on the left and closed on the right, and the strict upper endpoint for the exponent.
 
