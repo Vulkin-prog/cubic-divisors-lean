@@ -177,4 +177,12 @@ estimate the remainders. `LogLaw` yields the degree-one logarithmic law.
 `PrimeAverage.irreducible_log` and `PrimeAverage.LogLaw.uniform` give the
 closed-interval cumulative estimate with the floor at each endpoint.
 
-Theorems 1.2 and 1.3, the four numbered results in §§3–7, the local root counts and the cumulative logarithmic prime law of §2 are proved. Theorem 1.1 and Lemma 2.1 remain open.
+### §2. Distinct tuples
+
+`PrimeMasses` and `BandLimit` pass to fixed intervals. `DistinctSelections`
+uses functions with value 1 in inactive coordinates. `SelectionBounds`
+bounds the number of representations of one product, and
+`SelectionDensities` proves the CRT identity. `CoincidenceLoss` and
+`MainDensity` prove `Mass.product_law` for the main term.
+
+Theorems 1.2 and 1.3, the four numbered results in §§3–7, the local root counts, the cumulative prime law and the main term for distinct lists in §2 are proved. Theorem 1.1 and Lemma 2.1 remain open.

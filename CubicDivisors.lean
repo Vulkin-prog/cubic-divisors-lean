@@ -163,3 +163,10 @@ public import CubicDivisors.IdealAsymptotic
 public import CubicDivisors.LogLaw
 public import CubicDivisors.RootLog
 public import CubicDivisors.PrimeDistribution
+public import CubicDivisors.PrimeMasses
+public import CubicDivisors.BandLimit
+public import CubicDivisors.DistinctSelections
+public import CubicDivisors.SelectionBounds
+public import CubicDivisors.SelectionDensities
+public import CubicDivisors.CoincidenceLoss
+public import CubicDivisors.MainDensity

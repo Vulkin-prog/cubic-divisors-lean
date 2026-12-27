@@ -297,7 +297,16 @@ first logarithmic moment. The transfer from degree-one primes to polynomial
 roots uses the integral normalization and conductor argument from
 PolynomialVisits.
 
-Theorems 1.2 and 1.3, the four numbered results in §§3–7, the local root counts and the cumulative logarithmic prime law of §2 are proved. Theorem 1.1 and Lemma 2.1 remain open.
+### Distinct lists and local densities
+
+The product limit is proved for an arbitrary finite index type and any
+subset of active coordinates. On inserting a coordinate we discard at
+most one prime per previous coordinate, each costing at most a constant
+divided by log Z in the product of local densities. This estimate is
+uniform over the already chosen list. The total on ordered lists has no
+permutation divisor.
+
+Theorems 1.2 and 1.3, the four numbered results in §§3–7, the local root counts, the cumulative prime law and the main term for distinct lists in §2 are proved. Theorem 1.1 and Lemma 2.1 remain open.
 
 The cubic is fixed and need not be monic. The threshold may depend on the polynomial. Keep the two root weights independent, the dyadic interval open on the left and closed on the right, and the strict upper endpoint for the exponent.
 
