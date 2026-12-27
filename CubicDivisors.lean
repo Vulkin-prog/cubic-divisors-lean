@@ -192,3 +192,9 @@ public import CubicDivisors.UniformSelections
 public import CubicDivisors.LowerTests
 public import CubicDivisors.CompactTests
 public import CubicDivisors.ListLimits
+public import CubicDivisors.PrimePortions
+public import CubicDivisors.LargestFactor
+public import CubicDivisors.CubicGrowth
+public import CubicDivisors.PrimeLevels
+public import CubicDivisors.PowerCost
+public import CubicDivisors.SupplyMean

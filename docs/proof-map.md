@@ -203,4 +203,12 @@ give the arithmetic limit for a fixed mesh. `LowerTests`,
 `Mass.lemma_2_1_triangle` and `Mass.lemma_2_1_open`, with stronger
 union statements in `Mass.compact_tests` and `Mass.lower_limit`.
 
-Theorems 1.2 and 1.3, Lemma 2.1 and the four numbered results in §§3–7 are proved. Theorem 1.1 remains open.
+### §2. The mean with multiplicities
+
+`PrimePortions` and `LargestFactor` prove the pointwise identities,
+the cutoff at two large factors and the upper bound on the deficit.
+`CubicGrowth` gives `Mass.scaling` for the actual polynomial.
+`PrimeLevels`, `PowerCost` and `SupplyMean` prove the estimates
+`Mass.mean_cost` and `Mass.supply_limit` for the full multiplicity sum.
+
+Theorems 1.2 and 1.3, Lemma 2.1 and the four numbered results in §§3–7 are proved. The mean in §2 includes all prime powers. Theorem 1.1 remains open.

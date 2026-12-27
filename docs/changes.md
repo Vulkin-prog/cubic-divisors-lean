@@ -341,7 +341,23 @@ tests may cross the common face. The lower limit is taken in the
 extended reals so that the statement includes the unbounded case
 for the sequence of observations.
 
-Theorems 1.2 and 1.3, Lemma 2.1 and the four numbered results in §§3–7 are proved. Theorem 1.1 remains open.
+### §2. Multiplicities and the final cutoff
+
+A single cap on exponents works for the whole interval at a given prime.
+Summing up to one more than the integer part of `3 log Z / log p`
+costs at most four times the uniform root bound in rounding errors,
+after multiplication by the weight of the prime. The higher main terms
+are bounded by twice that root bound times the convergent square sum,
+divided by `log Z`. This proves the claimed mean without a separate
+exceptional event for the first prime power above Z.
+
+Take C at least two, so `n ≤ Z`. The contribution of the large prime
+factors is then at most `2(1+c)` on the complement of the desired
+event, with no error term at this step. The only remaining error
+comes from replacing the normalized size of the cubic by three.
+Absolute values allow both leading signs.
+
+Theorems 1.2 and 1.3, Lemma 2.1 and the four numbered results in §§3–7 are proved. The mean in §2 includes all prime powers. Theorem 1.1 remains open.
 
 The cubic is fixed and need not be monic. The threshold may depend on the polynomial. Keep the two root weights independent, the dyadic interval open on the left and closed on the right, and the strict upper endpoint for the exponent.
 

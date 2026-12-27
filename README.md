@@ -8,7 +8,7 @@ PDF SHA-256 · `a50e39a693f1b8d36dd6d3447fc69bc9cf416e9b792e6dbcd9e3af5766cab817
 
 The targets are the weighted two-divisor estimate for fixed irreducible cubic polynomials, its exponential-sum input, and the explicit lower density of integers producing a large prime factor.
 
-Theorems 1.2 and 1.3, Lemma 2.1 and the four numbered results in §§3–7 are proved. Theorem 1.1 remains open. No Palomar submission has been made for this work.
+Theorems 1.2 and 1.3, Lemma 2.1 and the four numbered results in §§3–7 are proved. The mean in §2 includes all prime powers. Theorem 1.1 remains open. No Palomar submission has been made for this work.
 
 [Proof map](docs/proof-map.md) · [Changes and limitations](docs/changes.md) · [Credits and licensing](NOTICE)
 
