@@ -258,7 +258,25 @@ the square-root cost of separating the endpoint. The only required
 frequencies have `1 ≤ |h| ≤ r`. This argument uses neither smooth bump
 functions nor an infinite frequency tail.
 
-Theorem 1.3, the four numbered results in §§3–7, the local root counts and a finite discrepancy estimate for §8 are proved. Theorems 1.1 and 1.2 and Lemma 2.1 remain open.
+### Theorem 1.2 in both orientations
+
+The resulting estimate applies for all `X ≥ 0` and `1 ≤ P ≤ H`. The endpoints
+of the interval of integers may be anywhere in `[-2X,2X]`. The other
+interval is arbitrary and is intersected with the dyadic range of the
+other modulus. It costs two binary comparisons, each with a logarithmic
+loss. The same proof works for a prescribed nonempty subfamily of pairs
+of intervals. The supremum over that family is taken inside both sums,
+so every root has its own choice.
+
+For `K = H³P` and `B = √(P/H)+(H³/P⁴)^(1/16)` take `r = floor H`,
+`δ = B+(KB)^(2/3)X^(1/3)/K`, `N = 2r+1` and `j = ceil(Nδ)`. Then
+`H B² ≥ 1` gives `1/j ≤ δ` and `j/N ≤ 2δ`. Since `δ³ ≥ B² X/K`,
+multiplying the window multiplier by `B √(1+2|h|X/K)` costs at most
+`3δ`. The total price is `Kδ` up to the allowed small power. The
+frequency range actually tested is `1 ≤ |h| ≤ floor H`. No transition
+between large and small X is needed.
+
+Theorems 1.2 and 1.3, the four numbered results in §§3–7 and the local root counts are proved. Theorem 1.1 and Lemma 2.1 remain open.
 
 The cubic is fixed and need not be monic. The threshold may depend on the polynomial. Keep the two root weights independent, the dyadic interval open on the left and closed on the right, and the strict upper endpoint for the exponent.
 

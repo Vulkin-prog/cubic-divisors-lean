@@ -153,4 +153,19 @@ real inequalities. `SampledModes` and `AveragePrice` pass to the rounded
 arguments with complex weights. `EndpointPrice` proves
 `Interval.discrepancy`, using tests for the weight, its conjugate and 1.
 
-Theorem 1.3, the four numbered results in §§3–7, the local root counts and a finite discrepancy estimate for §8 are proved. Theorems 1.1 and 1.2 and Lemma 2.1 remain open.
+### §8. The interval theorem
+
+`WindowChoice` chooses the grid. `TestAlgebra`, `TestEquality`, `TestOrder` and
+`SampledWave` handle the two coordinates of arbitrary sampled pairs.
+`RootTests.swap` interchanges the moduli with the full root unchanged.
+`MovingRange` and `MovingArgument` give the chopped and separated endpoint
+tests. `ClassInterval` counts actual integers with closed right endpoint.
+`IntervalExpansion` and `PairedDiscrepancy` recover the weighted pairing.
+`IndependentSuprema` and `MaximalDiscrepancy` pass to the individual suprema,
+and `below_maximal` verifies the reverse comparison with any selection.
+`SourceCount`, `ExponentialTests` and `LogarithmicPrice` supply the uniform
+constants. In `MaximalIntervals`, `Interval.maximal_strong` is the
+general form and `Interval.theorem_1_2` uses exactly the article's families
+of intervals in both orientations.
+
+Theorems 1.2 and 1.3, the four numbered results in §§3–7 and the local root counts are proved. Theorem 1.1 and Lemma 2.1 remain open.
