@@ -211,4 +211,13 @@ the cutoff at two large factors and the upper bound on the deficit.
 `PrimeLevels`, `PowerCost` and `SupplyMean` prove the estimates
 `Mass.mean_cost` and `Mass.supply_limit` for the full multiplicity sum.
 
-Theorems 1.2 and 1.3, Lemma 2.1 and the four numbered results in §§3–7 are proved. The mean in §2 includes all prime powers. Theorem 1.1 remains open.
+### §2. Reduction of Theorem 1.1
+
+`AverageTools`, `DensityEvent` and `DensityReduction` prove
+`Mass.density_reduction`. `FactorialSums` gives `Mass.nu_draw`,
+the identity of the sum over ordered divisors with its average
+over integers. `FreshSelection` splits off a fresh prime.
+`SelectionBalance` gives `Mass.gain_mean` for arbitrary test
+functions and tuple lengths.
+
+Seven of the eight numbered results are proved. The remaining result, Theorem 1.1, has been reduced to a lower bound for the mean surplus in §2.

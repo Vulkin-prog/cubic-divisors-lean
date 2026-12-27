@@ -198,3 +198,9 @@ public import CubicDivisors.CubicGrowth
 public import CubicDivisors.PrimeLevels
 public import CubicDivisors.PowerCost
 public import CubicDivisors.SupplyMean
+public import CubicDivisors.AverageTools
+public import CubicDivisors.DensityEvent
+public import CubicDivisors.DensityReduction
+public import CubicDivisors.FactorialSums
+public import CubicDivisors.FreshSelection
+public import CubicDivisors.SelectionBalance

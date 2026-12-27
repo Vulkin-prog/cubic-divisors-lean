@@ -357,7 +357,21 @@ event, with no error term at this step. The only remaining error
 comes from replacing the normalized size of the cubic by three.
 Absolute values allow both leading signs.
 
-Theorems 1.2 and 1.3, Lemma 2.1 and the four numbered results in §§3–7 are proved. The mean in §2 includes all prime powers. Theorem 1.1 remains open.
+### §2. An exact finite reduction
+
+`Mass.density_reduction` converts any lower bound for the mean
+positive part of `Y−1` to the stated type of lower density. The last
+limit uses the interval length, as in Theorem 1.1. The factor
+`1−2c` is retained. The largest prime divisor at 1 is defined to be 1.
+
+The proof of `Mass.gain_mean` places the last prime in the first
+coordinate of the longer list. The part up to total mass one and the
+additional triangle can be taken together, with the upper limit
+`min ((6−5r)/9) ((16−17r)/12)`. Its open interior also covers their
+common face. The eligible set excludes all previously selected primes
+before the subtraction is made.
+
+Seven of the eight numbered results are proved. The remaining result, Theorem 1.1, has been reduced to a lower bound for the mean surplus in §2.
 
 The cubic is fixed and need not be monic. The threshold may depend on the polynomial. Keep the two root weights independent, the dyadic interval open on the left and closed on the right, and the strict upper endpoint for the exponent.
 
