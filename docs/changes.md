@@ -371,7 +371,23 @@ additional triangle can be taken together, with the upper limit
 common face. The eligible set excludes all previously selected primes
 before the subtraction is made.
 
-Seven of the eight numbered results are proved. The remaining result, Theorem 1.1, has been reduced to a lower bound for the mean surplus in §2.
+### §2. Three choices and a different division point
+
+The proof of `Mass.gain_mean` permits a change of weight provided
+that the extra prime and the subtraction use exactly the same weight.
+We use positive tangent lines below the three rational functions on
+the indicated ranges. Their errors have explicit nonnegative quadratic
+factors. This will give polynomial integrands after the last prime
+is integrated out.
+
+The separation between the two intervals in the second row is now
+`12/31`. Twice this number is exactly the abscissa of the apex of
+the triangle. Disjointness and the upper charges from the original
+calculation still hold. `Charge.surplus_bound` deducts the small
+prime already chosen in the third row. It covers the empty list
+and a zero total above a quarter.
+
+Seven of the eight numbered results are proved. The pointwise estimate for all three choices in Theorem 1.1 is proved. The integral lower bound for their mean remains open.
 
 The cubic is fixed and need not be monic. The threshold may depend on the polynomial. Keep the two root weights independent, the dyadic interval open on the left and closed on the right, and the strict upper endpoint for the exponent.
 

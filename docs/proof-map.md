@@ -220,4 +220,13 @@ over integers. `FreshSelection` splits off a fresh prime.
 `SelectionBalance` gives `Mass.gain_mean` for arbitrary test
 functions and tuple lengths.
 
-Seven of the eight numbered results are proved. The remaining result, Theorem 1.1, has been reduced to a lower bound for the mean surplus in §2.
+### §2. Pointwise estimate
+
+`Allocation` partitions the ranges charged to T. `BalanceCost`
+proves an upper charge for each signed balance. `RowTests` defines
+the three tests with their rational linear coefficients.
+`SingleCharge`, `PairCharges` and `AllocationSum` use the original
+AM–GM and coverage results from `Seed` to obtain
+`Charge.net_charge` and `Charge.surplus_bound`.
+
+Seven of the eight numbered results are proved. The pointwise estimate for all three choices in Theorem 1.1 is proved. The integral lower bound for their mean remains open.

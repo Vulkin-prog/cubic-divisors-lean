@@ -204,3 +204,9 @@ public import CubicDivisors.DensityReduction
 public import CubicDivisors.FactorialSums
 public import CubicDivisors.FreshSelection
 public import CubicDivisors.SelectionBalance
+public import CubicDivisors.Allocation
+public import CubicDivisors.BalanceCost
+public import CubicDivisors.RowTests
+public import CubicDivisors.SingleCharge
+public import CubicDivisors.PairCharges
+public import CubicDivisors.AllocationSum
