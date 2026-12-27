@@ -222,3 +222,6 @@ public import CubicDivisors.TableSlices
 public import CubicDivisors.CubicQuadrature
 public import CubicDivisors.TriangleQuadrature
 public import CubicDivisors.LargestPrime
+public import CubicDivisors.DivisorWeights
+public import CubicDivisors.DivisorMaximal
+public import CubicDivisors.CompactSaving

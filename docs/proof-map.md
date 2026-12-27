@@ -248,4 +248,11 @@ and `Charge.density_from_table`.
 The count in `Mass.relative` uses `X < n ≤ 2X` and divides by X.
 `Mass.greatest` is the largest prime divisor, with value 1 for 1.
 
-All eight numbered results have Lean proofs, including the original lower density and a stronger constant. The Palomar comparison is in preparation.
+### §1. Unnumbered consequences
+
+`DivisorWeights` proves the rescaling for independent complex
+coefficients. `DivisorMaximal` gives `Interval.weighted_maximal`
+and `CompactSaving` gives `Interval.compact_saving` for the two
+orientations simultaneously.
+
+All eight numbered results have Lean proofs, as do the divisor-weighted and compact-region consequences of Theorem 1.2. The Palomar comparison is in preparation.

@@ -416,7 +416,20 @@ strictly more than `1/503689`. The original `1/1859256` follows
 independently from the published formula, with the original exponent
 range. No optimality claim is made.
 
-All eight numbered results have Lean proofs, including the original lower density and a stronger constant. The Palomar comparison is in preparation.
+### §1. Two consequences of Theorem 1.2
+
+The same bound for the sum of individual suprema holds when both
+coefficients are bounded by a fixed nonnegative real power of the
+divisor function on their respective moduli. Take absolute values of
+the outer weight. The exponent in the bound is divided into three
+equal parts, for the two weights and for the maximal theorem.
+
+On each compact subset of the open triangle we obtain a uniform
+saving `X^(1−η)` even with those divisor weights, and in both directions.
+For a point (r,s) in the compact set, the proof uses the upper bounds
+`H³ ≤ X^r` and `P ≤ X^s`, so the two scales need not be exact powers.
+
+All eight numbered results have Lean proofs, as do the divisor-weighted and compact-region consequences of Theorem 1.2. The Palomar comparison is in preparation.
 
 The cubic is fixed and need not be monic. The threshold may depend on the polynomial. Keep the two root weights independent, the dyadic interval open on the left and closed on the right, and the strict upper endpoint for the exponent.
 
