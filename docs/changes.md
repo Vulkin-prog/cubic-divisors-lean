@@ -323,7 +323,25 @@ estimate, without first requiring the whole box to be on one side of
 suffices. The resulting open set is invariant under permutation of the
 indices once we allow any choice of final coordinate.
 
-Theorems 1.2 and 1.3, the four numbered results in §§3–7 and the box asymptotics for both regions of Lemma 2.1 are proved. Theorem 1.1 and the passage to general test functions in Lemma 2.1 remain open.
+### §2. Lemma 2.1
+
+The normalized average `Mass.nu` uses the actual number of integers in
+the dyadic interval. The integrals are Lebesgue integrals on the closed
+unit cube, with boundedness and almost-everywhere continuity for a
+Riemann integrable test. The mesh proof uses half-open tiles and the
+infimum on each tile whose upper vertex lies in the open region.
+Uniform approximation of the support keeps all negative values under
+control. Applying the same argument to the negative test gives the
+upper bound. A nonnegative test only needs continuity at the points
+where it is positive.
+
+The admissible region can be the union over all choices of the last
+coordinate, together with the simplex. Compactly supported signed
+tests may cross the common face. The lower limit is taken in the
+extended reals so that the statement includes the unbounded case
+for the sequence of observations.
+
+Theorems 1.2 and 1.3, Lemma 2.1 and the four numbered results in §§3–7 are proved. Theorem 1.1 remains open.
 
 The cubic is fixed and need not be monic. The threshold may depend on the polynomial. Keep the two root weights independent, the dyadic interval open on the left and closed on the right, and the strict upper endpoint for the exponent.
 

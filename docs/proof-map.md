@@ -194,4 +194,13 @@ singletons. `RectangleRates` and `RectangleSaving` implement the exponent
 calculation. `BinaryScales` through `BinarySummation` sum the dyads.
 `Mass.domain_box` in `BoxDomain` covers both open regions.
 
-Theorems 1.2 and 1.3, the four numbered results in §§3–7 and the box asymptotics for both regions of Lemma 2.1 are proved. Theorem 1.1 and the passage to general test functions in Lemma 2.1 remain open.
+### §2. Test functions
+
+`UnitMesh` through `TileMeasures` prove the grid and convergence
+lemmas for a finite real product. `ListTests` and `UniformSelections`
+give the arithmetic limit for a fixed mesh. `LowerTests`,
+`CompactTests` and `ListLimits` prove `Mass.lemma_2_1_simplex`,
+`Mass.lemma_2_1_triangle` and `Mass.lemma_2_1_open`, with stronger
+union statements in `Mass.compact_tests` and `Mass.lower_limit`.
+
+Theorems 1.2 and 1.3, Lemma 2.1 and the four numbered results in §§3–7 are proved. Theorem 1.1 remains open.
