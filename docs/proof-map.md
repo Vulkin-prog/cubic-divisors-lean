@@ -237,4 +237,15 @@ list limits. `MarginalIntegral` and `TestGain` prove exact cancellation.
 `SurplusMean` gives `Charge.surplus_mean` with three integral terms,
 and `Charge.density_from_table`.
 
-Seven of the eight numbered results are proved. Theorem 1.1 has been reduced to the numerical comparison of three explicit integrals.
+### §2. Numerical comparison and the main theorem
+
+`SliceFormulas` and `TableSlices` perform the real change of coordinates.
+`CubicQuadrature` proves the exact polynomial rule.
+`TriangleQuadrature` verifies each rational integral.
+`LargestPrime` proves `Charge.theorem_1_1`, `Charge.density_example`,
+`Charge.exact_density`, `Charge.improved_density`,
+`Charge.improved_strict` and `Charge.improved_example`.
+The count in `Mass.relative` uses `X < n ≤ 2X` and divides by X.
+`Mass.greatest` is the largest prime divisor, with value 1 for 1.
+
+All eight numbered results have Lean proofs, including the original lower density and a stronger constant. The Palomar comparison is in preparation.

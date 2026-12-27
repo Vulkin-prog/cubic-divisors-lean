@@ -396,7 +396,27 @@ two individual coordinates and their sum. Each subtraction is supported
 in the closed simplex with margin one fifth. The nonnegative tests that
 include the extra prime use the full open domain from Lemma 2.1.
 
-Seven of the eight numbered results are proved. Theorem 1.1 has been reduced to the numerical comparison of three explicit integrals.
+### §2. Exact evaluation and Theorem 1.1
+
+The shear taking (x,y) to (x,x+y) preserves Lebesgue measure. Fubini
+reduces the second integral to the length
+`min (12/31) (r−12/31) − 1/4` and the third to an integral in x
+from 11/20 to 3/4. Both formulae change at most at the apex 24/31.
+On each side the integrand is a polynomial of degree at most three,
+so the three-point Simpson formula is exact. The proof derives that
+formula by integrating the monomials.
+
+The resulting lower bound for the mean surplus is the rational number
+`243952149508382720 / 606869450187875558451`, strictly greater than
+`1/2488`, which exceeds the published `149/372000`.
+Thus `0 ≤ c < 1/4976` suffices for the simpler bound with numerator
+`1/2488 − 2c` and denominator `1 − 2c`. At `c = 1/5000` this gives
+strictly more than `1/518126`. Keeping the exact coefficient gives
+strictly more than `1/503689`. The original `1/1859256` follows
+independently from the published formula, with the original exponent
+range. No optimality claim is made.
+
+All eight numbered results have Lean proofs, including the original lower density and a stronger constant. The Palomar comparison is in preparation.
 
 The cubic is fixed and need not be monic. The threshold may depend on the polynomial. Keep the two root weights independent, the dyadic interval open on the left and closed on the right, and the strict upper endpoint for the exponent.
 

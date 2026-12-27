@@ -217,3 +217,8 @@ public import CubicDivisors.TestGain
 public import CubicDivisors.TestBoundaries
 public import CubicDivisors.TestShapes
 public import CubicDivisors.SurplusMean
+public import CubicDivisors.SliceFormulas
+public import CubicDivisors.TableSlices
+public import CubicDivisors.CubicQuadrature
+public import CubicDivisors.TriangleQuadrature
+public import CubicDivisors.LargestPrime
