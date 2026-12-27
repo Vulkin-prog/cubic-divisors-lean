@@ -185,4 +185,13 @@ bounds the number of representations of one product, and
 `SelectionDensities` proves the CRT identity. `CoincidenceLoss` and
 `MainDensity` prove `Mass.product_law` for the main term.
 
-Theorems 1.2 and 1.3, the four numbered results in §§3–7, the local root counts, the cumulative prime law and the main term for distinct lists in §2 are proved. Theorem 1.1 and Lemma 2.1 remain open.
+### §2. Both box estimates
+
+`ClassHits` and `BoxErrors` separate the discrepancy over full roots.
+`SelectionCharge` and `BoxLimit` handle the range below total mass one.
+`ColumnWindows`, `ColumnDeletion` and `ErrorRectangle` use row-dependent
+singletons. `RectangleRates` and `RectangleSaving` implement the exponent
+calculation. `BinaryScales` through `BinarySummation` sum the dyads.
+`Mass.domain_box` in `BoxDomain` covers both open regions.
+
+Theorems 1.2 and 1.3, the four numbered results in §§3–7 and the box asymptotics for both regions of Lemma 2.1 are proved. Theorem 1.1 and the passage to general test functions in Lemma 2.1 remain open.

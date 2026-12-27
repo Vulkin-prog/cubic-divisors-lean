@@ -170,3 +170,16 @@ public import CubicDivisors.SelectionBounds
 public import CubicDivisors.SelectionDensities
 public import CubicDivisors.CoincidenceLoss
 public import CubicDivisors.MainDensity
+public import CubicDivisors.ClassHits
+public import CubicDivisors.BoxErrors
+public import CubicDivisors.SelectionCharge
+public import CubicDivisors.BoxLimit
+public import CubicDivisors.ColumnWindows
+public import CubicDivisors.ColumnDeletion
+public import CubicDivisors.ErrorRectangle
+public import CubicDivisors.RectangleRates
+public import CubicDivisors.RectangleSaving
+public import CubicDivisors.BinaryScales
+public import CubicDivisors.BinaryRectangles
+public import CubicDivisors.BinarySummation
+public import CubicDivisors.BoxDomain

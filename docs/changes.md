@@ -306,7 +306,24 @@ divided by log Z in the product of local densities. This estimate is
 uniform over the already chosen list. The total on ordered lists has no
 permutation divisor.
 
-Theorems 1.2 and 1.3, the four numbered results in §§3–7, the local root counts, the cumulative prime law and the main term for distinct lists in §2 are proved. Theorem 1.1 and Lemma 2.1 remain open.
+### No separate estimate for d dividing m in §2
+
+Once the first primes are fixed, each forbidden last prime d can be
+removed with the interval (d−1,d]. Thus a row is charged at most one
+whole interval and one singleton per previously selected prime. This
+uses exactly the freedom in Theorem 1.2. It avoids any lower cutoff on
+the size of the final prime for removing coincidences.
+
+For a box, take r to be the sum of the upper endpoints in the first
+coordinates and s the upper endpoint of the remaining coordinate.
+`K B = M^(5/6)P^(3/2)+M^(17/16)P^(3/4)` is increasing in both sizes.
+Consequently we can work up to `5r+9s < 6` and `17r+12s < 16` in the same
+estimate, without first requiring the whole box to be on one side of
+`r+s = 1`. On dyads with H below 2 or P above H the trivial estimate
+suffices. The resulting open set is invariant under permutation of the
+indices once we allow any choice of final coordinate.
+
+Theorems 1.2 and 1.3, the four numbered results in §§3–7 and the box asymptotics for both regions of Lemma 2.1 are proved. Theorem 1.1 and the passage to general test functions in Lemma 2.1 remain open.
 
 The cubic is fixed and need not be monic. The threshold may depend on the polynomial. Keep the two root weights independent, the dyadic interval open on the left and closed on the right, and the strict upper endpoint for the exponent.
 
