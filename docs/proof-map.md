@@ -144,4 +144,13 @@ powers of the loss explicit. `Exponential` proves `Expansion.theorem_1_3`
 with `M = H^3` and the original `Blocks.errorSize`, directly as the three sums
 over the two moduli and full roots.
 
-Theorem 1.3 and all four numbered results in §§3–7 are proved, as are the local root counts. Theorems 1.1 and 1.2 and Lemma 2.1 remain open.
+### §8. One-sided Fourier bounds
+
+`ChordBounds` through `GridSeries` compute the finite expansion up to
+an additive constant. `WindowFactor` and `WindowBounds` sandwich the
+centred fractional part. `SignedHarmonic` and `SmoothingPrice` contain the
+real inequalities. `SampledModes` and `AveragePrice` pass to the rounded
+arguments with complex weights. `EndpointPrice` proves
+`Interval.discrepancy`, using tests for the weight, its conjugate and 1.
+
+Theorem 1.3, the four numbered results in §§3–7, the local root counts and a finite discrepancy estimate for §8 are proved. Theorems 1.1 and 1.2 and Lemma 2.1 remain open.

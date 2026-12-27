@@ -126,3 +126,14 @@ public import CubicDivisors.LevelSum
 public import CubicDivisors.AllFrames
 public import CubicDivisors.ExponentialPrice
 public import CubicDivisors.Exponential
+public import CubicDivisors.ChordBounds
+public import CubicDivisors.CentredModes
+public import CubicDivisors.GridJump
+public import CubicDivisors.GridSeries
+public import CubicDivisors.WindowFactor
+public import CubicDivisors.WindowBounds
+public import CubicDivisors.SignedHarmonic
+public import CubicDivisors.SmoothingPrice
+public import CubicDivisors.SampledModes
+public import CubicDivisors.AveragePrice
+public import CubicDivisors.EndpointPrice

@@ -244,7 +244,21 @@ this costs `E⁸`, with `E ≤ C(A⁴H⁷)^(ε/56)` for constants depending only
 polynomial and ε. In particular there is no exceptional contribution to
 estimate after summing the bills.
 
-Theorem 1.3 and all four numbered results in §§3–7 are proved, as are the local root counts. Theorems 1.1 and 1.2 and Lemma 2.1 remain open.
+### A finite alternative for §8
+
+`Interval.discrepancy` bounds differences of fractional parts for arbitrary
+samples and weights, given exponential tests. Take `N = 2r+1` and replace
+each argument x by `floor(Nx)/N`. The single jump of the fractional part
+determines all its nonzero Fourier coefficients on this grid. The constant
+term cancels between endpoints. Averages over shifts 1 through j and 1−j
+through 0 give one-sided inequalities with error j/N, including at the
+jump itself. Their multipliers have size at most min(1,2N/(j|h|)).
+This decay pays both for moving the phase back from the grid and for
+the square-root cost of separating the endpoint. The only required
+frequencies have `1 ≤ |h| ≤ r`. This argument uses neither smooth bump
+functions nor an infinite frequency tail.
+
+Theorem 1.3, the four numbered results in §§3–7, the local root counts and a finite discrepancy estimate for §8 are proved. Theorems 1.1 and 1.2 and Lemma 2.1 remain open.
 
 The cubic is fixed and need not be monic. The threshold may depend on the polynomial. Keep the two root weights independent, the dyadic interval open on the left and closed on the right, and the strict upper endpoint for the exponent.
 
