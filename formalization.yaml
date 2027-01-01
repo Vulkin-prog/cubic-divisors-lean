@@ -11,9 +11,12 @@ project:
     in the choice of polynomial, with the polynomial fixed in the
     limit. We prove a maximal estimate for divisors md of F(n) with
     independent weights on the two roots, including the region where
-    md exceeds X. The proof uses short representatives for cubic roots,
-    a change of modulus by differencing, estimates for the energy of
-    reciprocals in progressions and a count of ordered lists of primes.
+    md exceeds X. We also bound weighted exponential sums over all roots
+    of F modulo md, with separate weights on their reductions modulo m
+    and d, even when m and d have common factors. The proof uses short
+    representatives for cubic roots, a change of modulus by differencing,
+    estimates for the energy of reciprocals in progressions and a count
+    of ordered lists of primes.
   authors:
     - name: Brice Pouly
       github: Vulkin-prog
@@ -64,6 +67,13 @@ sources:
     relationship: background
     note: Additive energy of reciprocals in a residue ring.
 related_formalizations:
+  - id: https://github.com/Vulkin-prog/liouville-chowla-c0/blob/98efd94fde15ea2bfac64b18701710b222b46bd0/recherche/cubics/Cubics.lean
+    relationship: adapts
+    note: >-
+      Brice Pouly’s preliminary algebraic, finite and numerical checks
+      are ported to Lean 4.37.1 in CubicDivisors/Seed.lean. They include
+      the proof that the two descriptions of the open triangle agree.
+      The source is licensed under CC BY 4.0 and credited in NOTICE.
   - id: https://github.com/Vulkin-prog/prime-variance-lean/tree/ee507c1dca1c2d8ad825ade691d9069d1abea1ce
     relationship: builds-on
     note: Bound on the divisor count in positive powers of its argument.
